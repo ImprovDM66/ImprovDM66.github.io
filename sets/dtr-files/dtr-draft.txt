@@ -1,0 +1,4012 @@
+﻿[CustomCards]
+	[
+		{
+			"name": "Ponman",
+			"rarity": "common",
+			"mana_cost": "{2}",
+			"type": "Creature — Darkner",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/0.png"
+			}
+		},
+		{
+			"name": "Stuck In The Bunker",
+			"rarity": "common",
+			"mana_cost": "{5}",
+			"type": "Instant",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/1.png"
+			}
+		},
+		{
+			"name": "A World Apart",
+			"rarity": "common",
+			"mana_cost": "{4}{W}",
+			"type": "Enchantment",
+			"collector_number": "44",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/2.png"
+			}
+		},
+		{
+			"name": "Chapter 4: Sanctuary",
+			"rarity": "rare",
+			"mana_cost": "{3}{W}{W}",
+			"type": "Enchantment — Saga",
+			"collector_number": "9",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/3.png"
+			}
+		},
+		{
+			"name": "Clerk Nurse",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Creature — Monster",
+			"collector_number": "10",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/4.png"
+			}
+		},
+		{
+			"name": "Fear of Deceit",
+			"rarity": "common",
+			"mana_cost": "{4}{W}{W}{W}",
+			"type": "Enchantment Creature — Darkner Knight",
+			"collector_number": "12",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/5.png"
+			}
+		},
+		{
+			"name": "Heal Prayer",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Instant",
+			"collector_number": "15",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/6.png"
+			}
+		},
+		{
+			"name": "Flying Saucer",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Artifact Creature — Darkner Alien",
+			"collector_number": "13",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/7.png"
+			}
+		},
+		{
+			"name": "Lost In Script",
+			"rarity": "common",
+			"mana_cost": "{W}{W}",
+			"type": "Instant",
+			"collector_number": "20",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/8.png"
+			}
+		},
+		{
+			"name": "Mr. Elegance",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Darkner Noble",
+			"collector_number": "23",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/9.png"
+			}
+		},
+		{
+			"name": "Mr. Society",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Creature — Darkner Noble",
+			"collector_number": "24",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/10.png"
+			}
+		},
+		{
+			"name": "Politics Bear",
+			"rarity": "common",
+			"mana_cost": "{3}{W}",
+			"type": "Creature — Bear Noble",
+			"collector_number": "26",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/11.png"
+			}
+		},
+		{
+			"name": "Ralsei, Speed Bump",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W}{W}",
+			"type": "Legendary Creature — Darkner Priest",
+			"collector_number": "29",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/12.png"
+			}
+		},
+		{
+			"name": "Shattering Prophecy",
+			"rarity": "common",
+			"mana_cost": "{3}{W}",
+			"type": "Instant",
+			"collector_number": "35",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/13.png"
+			}
+		},
+		{
+			"name": "Shino Beetle",
+			"rarity": "common",
+			"mana_cost": "{3}{W}",
+			"type": "Creature — Insect Ninja",
+			"collector_number": "36",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/14.png"
+			}
+		},
+		{
+			"name": "Supportive Mother",
+			"rarity": "common",
+			"mana_cost": "{2}{W}",
+			"type": "Creature — Cat Civilian",
+			"collector_number": "38",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/15.png"
+			}
+		},
+		{
+			"name": "Tasques",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Cat",
+			"collector_number": "40",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/16.png"
+			}
+		},
+		{
+			"name": "The Calm Field",
+			"rarity": "rare",
+			"mana_cost": "{3}{W}",
+			"type": "Enchantment",
+			"collector_number": "8",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/17.png"
+			}
+		},
+		{
+			"name": "Watchful Kid",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W}",
+			"type": "Creature — Monster Student",
+			"collector_number": "42",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/18.png"
+			}
+		},
+		{
+			"name": "A Gift From the Veil",
+			"rarity": "rare",
+			"mana_cost": "{3}{U}{U}",
+			"type": "Enchantment — Aura",
+			"collector_number": "57",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/19.png"
+			}
+		},
+		{
+			"name": "A Glue!",
+			"rarity": "common",
+			"mana_cost": "{3}{U}",
+			"type": "Sorcery",
+			"collector_number": "58",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/20.png"
+			}
+		},
+		{
+			"name": "Addison Alley",
+			"rarity": "uncommon",
+			"mana_cost": "{5}{U}{U}",
+			"type": "Sorcery",
+			"collector_number": "45",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/21.png"
+			}
+		},
+		{
+			"name": "An Angel's Gift",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Enchantment — Aura",
+			"collector_number": "46",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/22.png"
+			}
+		},
+		{
+			"name": "Bibliox",
+			"rarity": "common",
+			"mana_cost": "{4}{U}",
+			"type": "Creature — Book Darkner",
+			"collector_number": "48",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/23.png"
+			}
+		},
+		{
+			"name": "Blue's Shoes",
+			"rarity": "uncommon",
+			"mana_cost": "{6}{U}",
+			"type": "Artifact — Equipment",
+			"collector_number": "49",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/24.png"
+			}
+		},
+		{
+			"name": "Chapter 2: Cyber City",
+			"rarity": "rare",
+			"mana_cost": "{3}{U}{U}",
+			"type": "Enchantment — Saga",
+			"collector_number": "50",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/25.png"
+			}
+		},
+		{
+			"name": "Check",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Instant",
+			"collector_number": "51",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/26.png"
+			}
+		},
+		{
+			"name": "Curious Kid",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U}",
+			"type": "Creature — Bird Kid",
+			"collector_number": "53",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/27.png"
+			}
+		},
+		{
+			"name": "Fear of Fate",
+			"rarity": "common",
+			"mana_cost": "{4}{U}{U}{U}",
+			"type": "Enchantment Creature — Construct Darkner",
+			"collector_number": "55",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/28.png"
+			}
+		},
+		{
+			"name": "Huddle Up",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Sorcery",
+			"collector_number": "60",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/29.png"
+			}
+		},
+		{
+			"name": "Jigsaw Joe",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Darkner",
+			"collector_number": "63",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/30.png"
+			}
+		},
+		{
+			"name": "Lost in The Drink",
+			"rarity": "common",
+			"mana_cost": "{2}{U}{U}",
+			"type": "Instant",
+			"collector_number": "65",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/31.png"
+			}
+		},
+		{
+			"name": "Loving Glow",
+			"rarity": "common",
+			"mana_cost": "{3}{U}",
+			"type": "Enchantment — Aura",
+			"collector_number": "66",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/32.png"
+			}
+		},
+		{
+			"name": "Muscle Memory",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}{U}",
+			"type": "Enchantment",
+			"collector_number": "68",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/33.png"
+			}
+		},
+		{
+			"name": "Popup",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Creature — Darkner Pest",
+			"collector_number": "74",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/34.png"
+			}
+		},
+		{
+			"name": "Quiz Vortex",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Creature — Darkner Illusion",
+			"collector_number": "76",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/35.png"
+			}
+		},
+		{
+			"name": "Shyren",
+			"rarity": "common",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Merfolk Performer",
+			"collector_number": "77",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/36.png"
+			}
+		},
+		{
+			"name": "Skip Dialogue",
+			"rarity": "common",
+			"mana_cost": "{U}{U}{U}{U}",
+			"type": "Instant",
+			"collector_number": "78",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/37.png"
+			}
+		},
+		{
+			"name": "Soaring Show-Off",
+			"rarity": "common",
+			"mana_cost": "{2}{U}",
+			"type": "Creature — Bird Warrior",
+			"collector_number": "79",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/38.png"
+			}
+		},
+		{
+			"name": "Sudden Nap",
+			"rarity": "common",
+			"mana_cost": "{4}{U}",
+			"type": "Instant",
+			"collector_number": "80",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/39.png"
+			}
+		},
+		{
+			"name": "The Human's Tale",
+			"rarity": "rare",
+			"mana_cost": "{4}{U}{U}",
+			"type": "Enchantment",
+			"collector_number": "61",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/40.png"
+			}
+		},
+		{
+			"name": "The Place Where it Rained",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}",
+			"type": "Enchantment",
+			"collector_number": "73",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/41.png"
+			}
+		},
+		{
+			"name": "Thrash Yourself",
+			"rarity": "uncommon",
+			"mana_cost": "{U}",
+			"type": "Instant",
+			"collector_number": "83",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/42.png"
+			}
+		},
+		{
+			"name": "Water Cooler",
+			"rarity": "common",
+			"mana_cost": "{4}{U}{U}",
+			"type": "Artifact Creature — Darkner Incarnation",
+			"collector_number": "84",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/43.png"
+			}
+		},
+		{
+			"name": "Weftwalking",
+			"rarity": "mythic",
+			"mana_cost": "{4}{U}{U}",
+			"type": "Enchantment",
+			"collector_number": "85",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/44.png"
+			}
+		},
+		{
+			"name": "Battle For Identity",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{R}{R}",
+			"type": "Battle — Boss",
+			"collector_number": "132",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://improvdm66.github.io/sets/DTR-files/img/45_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/45_front.png"
+			}
+		},
+		{
+			"name": "Chapter 1: Duel of Dark Castles",
+			"rarity": "rare",
+			"mana_cost": "{3}{B}{B}",
+			"type": "Enchantment — Saga",
+			"collector_number": "89",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/46.png"
+			}
+		},
+		{
+			"name": "Coaxed Truth",
+			"rarity": "common",
+			"mana_cost": "{4}{B}",
+			"type": "Sorcery",
+			"collector_number": "90",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/47.png"
+			}
+		},
+		{
+			"name": "Dark Deal",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B}",
+			"type": "Sorcery",
+			"collector_number": "91",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/48.png"
+			}
+		},
+		{
+			"name": "Dread Call",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Sorcery",
+			"collector_number": "92",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/49.png"
+			}
+		},
+		{
+			"name": "Dreams of a Better World",
+			"rarity": "common",
+			"mana_cost": "{3}{B}",
+			"type": "Sorcery",
+			"collector_number": "93",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/50.png"
+			}
+		},
+		{
+			"name": "ERAM, Mantle Holder",
+			"rarity": "common",
+			"mana_cost": "{3}{B}",
+			"type": "Legendary Creature — Shadow Darkner",
+			"collector_number": "94",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/51.png"
+			}
+		},
+		{
+			"name": "Fan Favorite",
+			"rarity": "common",
+			"mana_cost": "{3}{B}",
+			"type": "Creature — Human Rogue",
+			"collector_number": "95",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/52.png"
+			}
+		},
+		{
+			"name": "Fear of Fatherly Hate",
+			"rarity": "common",
+			"mana_cost": "{4}{B}{B}{B}",
+			"type": "Enchantment Creature — Card Darkner",
+			"collector_number": "96",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/53.png"
+			}
+		},
+		{
+			"name": "Feed The Swarm",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Sorcery",
+			"collector_number": "97",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/54.png"
+			}
+		},
+		{
+			"name": "Inner Demon",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B}{B}",
+			"type": "Enchantment — Aura",
+			"collector_number": "101",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/55.png"
+			}
+		},
+		{
+			"name": "Kaw Kaw",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Creature — Bird Plant",
+			"collector_number": "102",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/56.png"
+			}
+		},
+		{
+			"name": "Loss of Self",
+			"rarity": "rare",
+			"mana_cost": "{3}{B}{B}",
+			"type": "Enchantment — Aura Curse",
+			"collector_number": "106",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/57.png"
+			}
+		},
+		{
+			"name": "Mournful Decision",
+			"rarity": "common",
+			"mana_cost": "{2}{B}{B}",
+			"type": "Sorcery",
+			"collector_number": "107",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/58.png"
+			}
+		},
+		{
+			"name": "Proceed",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Instant",
+			"collector_number": "110",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/59.png"
+			}
+		},
+		{
+			"name": "Quiet Kid",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{B}",
+			"type": "Creature — Cat Warlock",
+			"collector_number": "111",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/60.png"
+			}
+		},
+		{
+			"name": "Secret Boss",
+			"rarity": "rare",
+			"mana_cost": "{3}{B}{B}",
+			"type": "Enchantment — Aura",
+			"collector_number": "115",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/61.png"
+			}
+		},
+		{
+			"name": "Shadow Guy",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Creature — Shadow Darkner",
+			"collector_number": "116",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/62.png"
+			}
+		},
+		{
+			"name": "Shadow Monster",
+			"rarity": "common",
+			"mana_cost": "{2}{B}",
+			"type": "Creature — Shadow",
+			"collector_number": "117",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/63.png"
+			}
+		},
+		{
+			"name": "The Lone Tree",
+			"rarity": "common",
+			"mana_cost": "{1}{B}",
+			"type": "Enchantment Creature — Plant Spirit",
+			"collector_number": "105",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/64.png"
+			}
+		},
+		{
+			"name": "Sheary",
+			"rarity": "common",
+			"mana_cost": "{3}{B}",
+			"type": "Creature — Darkner",
+			"collector_number": "118",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/65.png"
+			}
+		},
+		{
+			"name": "The Roaring",
+			"rarity": "mythic",
+			"mana_cost": "{3}{B}{B}",
+			"type": "Enchantment — Saga",
+			"collector_number": "112",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/66.png"
+			}
+		},
+		{
+			"name": "The Titan's Rise",
+			"rarity": "rare",
+			"mana_cost": "{5}{B}{B}",
+			"type": "Battle — Boss",
+			"collector_number": "125",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://improvdm66.github.io/sets/DTR-files/img/67_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/67_front.png"
+			}
+		},
+		{
+			"name": "Thrilling Encore",
+			"rarity": "rare",
+			"mana_cost": "{4}{B}",
+			"type": "Instant",
+			"collector_number": "123",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/69.png"
+			}
+		},
+		{
+			"name": "Titan Spawn",
+			"rarity": "common",
+			"mana_cost": "{B}",
+			"type": "Creature — Shadow",
+			"collector_number": "124",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/70.png"
+			}
+		},
+		{
+			"name": "Wiccabel",
+			"rarity": "common",
+			"mana_cost": "{4}{B}{B}",
+			"type": "Artifact Creature — Darkner",
+			"collector_number": "128",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/71.png"
+			}
+		},
+		{
+			"name": "Accidental Breakage",
+			"rarity": "common",
+			"mana_cost": "{2}{R}",
+			"type": "Instant",
+			"collector_number": "129",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/72.png"
+			}
+		},
+		{
+			"name": "A Special Service",
+			"rarity": "common",
+			"mana_cost": "{3}{R}{R}",
+			"type": "Enchantment — Saga",
+			"collector_number": "160",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/73.png"
+			}
+		},
+		{
+			"name": "Antlion",
+			"rarity": "common",
+			"mana_cost": "{4}{R}",
+			"type": "Creature — Bug Darkner",
+			"collector_number": "131",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/74.png"
+			}
+		},
+		{
+			"name": "A Tail of Hell Will Grow",
+			"rarity": "rare",
+			"mana_cost": "{6}{B}{B}",
+			"type": "Enchantment — Saga",
+			"collector_number": "122",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/75.png"
+			}
+		},
+		{
+			"name": "Bending The Rules",
+			"rarity": "uncommon",
+			"mana_cost": "{R/P}",
+			"type": "Instant",
+			"collector_number": "133",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/77.png"
+			}
+		},
+		{
+			"name": "Bonus Round",
+			"rarity": "rare",
+			"mana_cost": "{1}{R}{R}",
+			"type": "Sorcery",
+			"collector_number": "135",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/78.png"
+			}
+		},
+		{
+			"name": "Chapter 3: World of Screens",
+			"rarity": "rare",
+			"mana_cost": "{3}{R}{R}",
+			"type": "Enchantment — Saga",
+			"collector_number": "136",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/79.png"
+			}
+		},
+		{
+			"name": "Cuptain",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Creature — Darkner",
+			"collector_number": "137",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/80.png"
+			}
+		},
+		{
+			"name": "Green's Apron",
+			"rarity": "uncommon",
+			"mana_cost": "{6}{G}",
+			"type": "Artifact — Equipment",
+			"collector_number": "191",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/81.png"
+			}
+		},
+		{
+			"name": "Important Clerk",
+			"rarity": "common",
+			"mana_cost": "{2}{R}",
+			"type": "Artifact Creature — Construct Darkner",
+			"collector_number": "141",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/82.png"
+			}
+		},
+		{
+			"name": "Jevil, Finally Free",
+			"rarity": "rare",
+			"mana_cost": "{2}{R}",
+			"type": "Legendary Creature — Card Darkner",
+			"collector_number": "143",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/83.png"
+			}
+		},
+		{
+			"name": "Jubilant Joyrider",
+			"rarity": "common",
+			"mana_cost": "{R}",
+			"type": "Creature — Dog",
+			"collector_number": "144",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/84.png"
+			}
+		},
+		{
+			"name": "Lancer, Sweet Ride",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}",
+			"type": "Legendary Creature — Card Rebel",
+			"collector_number": "145",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/85.png"
+			}
+		},
+		{
+			"name": "Nubert, Beloved",
+			"rarity": "common",
+			"mana_cost": "{3}{R}",
+			"type": "Legendary Creature — Darkner",
+			"collector_number": "148",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/86.png"
+			}
+		},
+		{
+			"name": "Pain Of Spotlight",
+			"rarity": "common",
+			"mana_cost": "{2}{R}",
+			"type": "Instant",
+			"collector_number": "149",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/87.png"
+			}
+		},
+		{
+			"name": "Pippins",
+			"rarity": "common",
+			"mana_cost": "{2}{R}",
+			"type": "Creature — Dice Darkner",
+			"collector_number": "150",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/88.png"
+			}
+		},
+		{
+			"name": "Fear of Abandonment",
+			"rarity": "common",
+			"mana_cost": "{4}{R}{R}{R}",
+			"type": "Enchantment Creature — Darkner Performer",
+			"collector_number": "138",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/89.png"
+			}
+		},
+		{
+			"name": "Rude Buster",
+			"rarity": "common",
+			"mana_cost": "{2}{R}",
+			"type": "Instant",
+			"collector_number": "152",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/90.png"
+			}
+		},
+		{
+			"name": "Rudinn",
+			"rarity": "common",
+			"mana_cost": "{1}{R}",
+			"type": "Creature — Card Darkner",
+			"collector_number": "153",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/91.png"
+			}
+		},
+		{
+			"name": "Rudinn Ranger",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}",
+			"type": "Creature — Card Darkner",
+			"collector_number": "154",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/92.png"
+			}
+		},
+		{
+			"name": "Shot In The Dark",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R}",
+			"type": "Sorcery",
+			"collector_number": "156",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/93.png"
+			}
+		},
+		{
+			"name": "Stolen Strategy",
+			"rarity": "rare",
+			"mana_cost": "{4}{R}",
+			"type": "Enchantment",
+			"collector_number": "161",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/94.png"
+			}
+		},
+		{
+			"name": "Susie's Idea",
+			"rarity": "common",
+			"mana_cost": "{2}{R}{R}",
+			"type": "Instant",
+			"collector_number": "164",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/95.png"
+			}
+		},
+		{
+			"name": "Susie, Rough Student",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{R}",
+			"type": "Legendary Creature — Monster Knight",
+			"collector_number": "163",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/96.png"
+			}
+		},
+		{
+			"name": "Warrior Of The Sauce",
+			"rarity": "rare",
+			"mana_cost": "{3}{R}{R}",
+			"type": "Creature — Homonculus Warrior",
+			"collector_number": "168",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/97.png"
+			}
+		},
+		{
+			"name": "Willful Peon",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}{R}",
+			"type": "Sorcery",
+			"collector_number": "169",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/98.png"
+			}
+		},
+		{
+			"name": "X-Slash",
+			"rarity": "common",
+			"mana_cost": "{3}{R}{R}",
+			"type": "Sorcery",
+			"collector_number": "170",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/99.png"
+			}
+		},
+		{
+			"name": "Block Tree",
+			"rarity": "common",
+			"mana_cost": "{G}",
+			"type": "Creature — Treefolk Darkner",
+			"collector_number": "173",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/100.png"
+			}
+		},
+		{
+			"name": "Something Borrowed",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}",
+			"type": "Sorcery",
+			"collector_number": "158",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/101.png"
+			}
+		},
+		{
+			"name": "Car Guy",
+			"rarity": "common",
+			"mana_cost": "{2}{G}",
+			"type": "Creature — Snail Monster",
+			"collector_number": "175",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/102.png"
+			}
+		},
+		{
+			"name": "Chapter 5: A Field of Pink and Gold",
+			"rarity": "rare",
+			"mana_cost": "{3}{G}{G}",
+			"type": "Enchantment — Saga",
+			"collector_number": "176",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/103.png"
+			}
+		},
+		{
+			"name": "Duck Side Ride",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G}{G}",
+			"type": "Battle — Boss",
+			"collector_number": "178",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://improvdm66.github.io/sets/DTR-files/img/104_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/104_front.png"
+			}
+		},
+		{
+			"name": "Fear of Smothering",
+			"rarity": "common",
+			"mana_cost": "{4}{G}{G}{G}",
+			"type": "Enchantment Creature — Plant Darkner",
+			"collector_number": "179",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/106.png"
+			}
+		},
+		{
+			"name": "Generous Patron",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G}",
+			"type": "Creature — Elf Advisor",
+			"collector_number": "185",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/107.png"
+			}
+		},
+		{
+			"name": "Floradinn",
+			"rarity": "common",
+			"mana_cost": "{3}{G}",
+			"type": "Creature — Plant Darkner",
+			"collector_number": "183",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/108.png"
+			}
+		},
+		{
+			"name": "Gerson, Rough Teacher",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{G}",
+			"type": "Legendary Enchantment Creature — Turtle Warrior",
+			"collector_number": "187",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/109.png"
+			}
+		},
+		{
+			"name": "Green, Kind Chef",
+			"rarity": "common",
+			"mana_cost": "{3}{G}{G}",
+			"type": "Legendary Creature — Plant Cook",
+			"collector_number": "189",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/110.png"
+			}
+		},
+		{
+			"name": "Jockingston Grows The Beard",
+			"rarity": "common",
+			"mana_cost": "{2}{G}",
+			"type": "Enchantment — Saga",
+			"collector_number": "196",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/111.png"
+			}
+		},
+		{
+			"name": "Knock Their Hats Off",
+			"rarity": "common",
+			"mana_cost": "{2}{G}",
+			"type": "Instant",
+			"collector_number": "197",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/112.png"
+			}
+		},
+		{
+			"name": "Kooby",
+			"rarity": "common",
+			"mana_cost": "{4}{G}",
+			"type": "Creature — Bug Darkner",
+			"collector_number": "198",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/113.png"
+			}
+		},
+		{
+			"name": "Leafling",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Creature — Plant",
+			"collector_number": "199",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/114.png"
+			}
+		},
+		{
+			"name": "Lost In The Field of Dreams",
+			"rarity": "common",
+			"mana_cost": "{2}{G}",
+			"type": "Instant",
+			"collector_number": "200",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/115.png"
+			}
+		},
+		{
+			"name": "Moss Muncher",
+			"rarity": "common",
+			"mana_cost": "{3}{G}",
+			"type": "Instant",
+			"collector_number": "203",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/116.png"
+			}
+		},
+		{
+			"name": "Ms. Boom",
+			"rarity": "common",
+			"mana_cost": "{3}{G}",
+			"type": "Creature — Turtle Elder",
+			"collector_number": "205",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/117.png"
+			}
+		},
+		{
+			"name": "Ribbick",
+			"rarity": "common",
+			"mana_cost": "{1}{G}",
+			"type": "Creature — Darkner",
+			"collector_number": "210",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/118.png"
+			}
+		},
+		{
+			"name": "Shadow Of An Act Never Done",
+			"rarity": "common",
+			"mana_cost": "{4}{G}{G}",
+			"type": "Enchantment Creature — Deer Shadow",
+			"collector_number": "211",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/119.png"
+			}
+		},
+		{
+			"name": "Smitten Cactus",
+			"rarity": "common",
+			"mana_cost": "{2}{G}",
+			"type": "Creature — Plant Darkner",
+			"collector_number": "213",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/120.png"
+			}
+		},
+		{
+			"name": "Sports Kid",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{G}",
+			"type": "Creature — Snake Warrior",
+			"collector_number": "214",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/121.png"
+			}
+		},
+		{
+			"name": "The Crowd Goes Wild",
+			"rarity": "uncommon",
+			"mana_cost": "{X}{G}",
+			"type": "Sorcery",
+			"collector_number": "177",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/122.png"
+			}
+		},
+		{
+			"name": "The Green Rivers Flow",
+			"rarity": "common",
+			"mana_cost": "{4}{G}",
+			"type": "Enchantment — Saga",
+			"collector_number": "190",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/123.png"
+			}
+		},
+		{
+			"name": "A Destined View",
+			"rarity": "rare",
+			"mana_cost": "{1}{G}{U}",
+			"type": "Enchantment",
+			"collector_number": "224",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/124.png"
+			}
+		},
+		{
+			"name": "Alvin, Kind Priest",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{G}{W}",
+			"type": "Legendary Creature — Turtle Cleric",
+			"collector_number": "218",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/125.png"
+			}
+		},
+		{
+			"name": "Aqua's Knife",
+			"rarity": "uncommon",
+			"mana_cost": "{5}{U}{B}",
+			"type": "Artifact — Equipment",
+			"collector_number": "220",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/126.png"
+			}
+		},
+		{
+			"name": "Aqua, Impish Sprout",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}{B}",
+			"type": "Legendary Creature — Plant Rogue",
+			"collector_number": "219",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/127.png"
+			}
+		},
+		{
+			"name": "Asgore, Lost in Theory",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{W}{U}",
+			"type": "Legendary Creature — Goat Officer",
+			"collector_number": "221",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/128.png"
+			}
+		},
+		{
+			"name": "Blue, Sweet Truthsayer",
+			"rarity": "rare",
+			"mana_cost": "{2}{W}{U}",
+			"type": "Legendary Creature — Plant Performer",
+			"collector_number": "222",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/129.png"
+			}
+		},
+		{
+			"name": "Fight for Fame",
+			"rarity": "rare",
+			"mana_cost": "{2}{U}{R}",
+			"type": "Battle — Boss",
+			"collector_number": "225",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://improvdm66.github.io/sets/DTR-files/img/130_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/130_front.png"
+			}
+		},
+		{
+			"name": "Fight For Freedom",
+			"rarity": "common",
+			"mana_cost": "{1}{B}{R}",
+			"type": "Battle — Boss",
+			"collector_number": "227",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://improvdm66.github.io/sets/DTR-files/img/132_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/132_front.png"
+			}
+		},
+		{
+			"name": "Flowery's Scarf",
+			"rarity": "mythic",
+			"mana_cost": "{2}{W}{U}{B}{R}{G}",
+			"type": "Artifact — Equipment",
+			"collector_number": "228",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://improvdm66.github.io/sets/DTR-files/img/134_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/134_front.png"
+			}
+		},
+		{
+			"name": "Icey Handoff",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{R}{W}",
+			"type": "Sorcery",
+			"collector_number": "230",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/136.png"
+			}
+		},
+		{
+			"name": "K Round, Impenetrable",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{B}{R}",
+			"type": "Legendary Creature — Dog Darkner",
+			"collector_number": "231",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/137.png"
+			}
+		},
+		{
+			"name": "King, Card Menace",
+			"rarity": "common",
+			"mana_cost": "{3}{U}{B}",
+			"type": "Legendary Creature — Card Darkner",
+			"collector_number": "232",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/138.png"
+			}
+		},
+		{
+			"name": "Kris and Ralsei, Prophecy Bound",
+			"rarity": "mythic",
+			"mana_cost": "{4}{W}{B}{G}",
+			"type": "Legendary Creature — Goat Human Hero",
+			"collector_number": "233",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/139.png"
+			}
+		},
+		{
+			"name": "Lancer, Hench-Kid",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W/B}{W/B}",
+			"type": "Legendary Creature — Card Rogue",
+			"collector_number": "253",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/141.png"
+			}
+		},
+		{
+			"name": "Malius, Smith Head",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{R}{G}",
+			"type": "Legendary Creature — Darkner Doctor",
+			"collector_number": "235",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/142.png"
+			}
+		},
+		{
+			"name": "Noelle, Used Up",
+			"rarity": "mythic",
+			"mana_cost": "{1}{U}{B}",
+			"type": "Legendary Creature — Elk Cleric",
+			"collector_number": "237",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://improvdm66.github.io/sets/DTR-files/img/143_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/143_front.png"
+			}
+		},
+		{
+			"name": "Orange's Glove",
+			"rarity": "uncommon",
+			"mana_cost": "{5}{R}{W}",
+			"type": "Artifact — Equipment",
+			"collector_number": "239",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/144.png"
+			}
+		},
+		{
+			"name": "Orange, Brave Mouse",
+			"rarity": "rare",
+			"mana_cost": "{2}{R}{W}",
+			"type": "Legendary Creature — Rat Plant Coward",
+			"collector_number": "238",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/145.png"
+			}
+		},
+		{
+			"name": "Island",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Island",
+			"collector_number": "282",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/146.png"
+			}
+		},
+		{
+			"name": "Queen, Cyber Overmistress",
+			"rarity": "mythic",
+			"mana_cost": "{2}{U}{R}{W}",
+			"type": "Legendary Artifact Creature — Construct Darkner",
+			"collector_number": "241",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/147.png"
+			}
+		},
+		{
+			"name": "Ramb, Too Much Knowledge",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{U}{R}",
+			"type": "Legendary Creature — Construct Darkner",
+			"collector_number": "242",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/148.png"
+			}
+		},
+		{
+			"name": "Seam, Scavenger Of Battle",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{B}{G}",
+			"type": "Legendary Creature — Cat Darkner Advisor",
+			"collector_number": "243",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/149.png"
+			}
+		},
+		{
+			"name": "Seth's Spectacles",
+			"rarity": "uncommon",
+			"mana_cost": "{5}{U}{R}",
+			"type": "Artifact — Equipment",
+			"collector_number": "245",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/150.png"
+			}
+		},
+		{
+			"name": "Seth, Bookworm",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U}{R}",
+			"type": "Legendary Creature — Plant Wizard",
+			"collector_number": "244",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/151.png"
+			}
+		},
+		{
+			"name": "Sound Of Justice, Facsimilie",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{W}{B}",
+			"type": "Legendary Creature — Shadow Warrior",
+			"collector_number": "246",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/152.png"
+			}
+		},
+		{
+			"name": "Spamton, Missed [[Shot]]",
+			"rarity": "mythic",
+			"mana_cost": "{1}{R}",
+			"type": "Legendary Creature — Gremlin Darkner",
+			"collector_number": "159",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://improvdm66.github.io/sets/DTR-files/img/153_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/153_front.png"
+			}
+		},
+		{
+			"name": "Susie and Lancer, Bad Guys",
+			"rarity": "mythic",
+			"mana_cost": "{3}{B/R}{B/R}",
+			"type": "Legendary Creature — Monster Darkner Villain",
+			"collector_number": "254",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/155.png"
+			}
+		},
+		{
+			"name": "Susie and Ralsei, Castle Town Heroes",
+			"rarity": "mythic",
+			"mana_cost": "{3}{R/G}{R/W}",
+			"type": "Legendary Creature — Dinasour Goat Hero",
+			"collector_number": "255",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/156.png"
+			}
+		},
+		{
+			"name": "Sweet Cap'n Cakes, Music Enthusiasts",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{G}{U}",
+			"type": "Legendary Creature — Darkner Performer",
+			"collector_number": "247",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/157.png"
+			}
+		},
+		{
+			"name": "Tenna, CRT Let Loose",
+			"rarity": "mythic",
+			"mana_cost": "{3}{G}{U}{R}",
+			"type": "Legendary Artifact Creature — Construct Darkner Performer",
+			"collector_number": "248",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/158.png"
+			}
+		},
+		{
+			"name": "The Delta Warriors",
+			"rarity": "mythic",
+			"mana_cost": "{2}{G}{W}{U}{B}",
+			"type": "Legendary Creature — Human Darkner Dinasour Hero",
+			"collector_number": "223",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/159.png"
+			}
+		},
+		{
+			"name": "Triple Trucies",
+			"rarity": "rare",
+			"mana_cost": "{5}{W}{U}",
+			"type": "Sorcery",
+			"collector_number": "249",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/160.png"
+			}
+		},
+		{
+			"name": "Undyne, Late Night Responder",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{R}{W}",
+			"type": "Legendary Creature — Merfolk Officer",
+			"collector_number": "250",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/161.png"
+			}
+		},
+		{
+			"name": "Forest",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Forest",
+			"collector_number": "285",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/162.png"
+			}
+		},
+		{
+			"name": "Yellow, Self-Inflicted Justice",
+			"rarity": "rare",
+			"mana_cost": "{2}{G}{W}",
+			"type": "Legendary Creature — Plant Officer",
+			"collector_number": "251",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/163.png"
+			}
+		},
+		{
+			"name": "Axe Of Justice",
+			"rarity": "uncommon",
+			"mana_cost": "{7}",
+			"type": "Artifact — Equipment",
+			"collector_number": "256",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/164.png"
+			}
+		},
+		{
+			"name": "Black Shard",
+			"rarity": "uncommon",
+			"mana_cost": "{7}",
+			"type": "Artifact — Equipment",
+			"collector_number": "257",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/165.png"
+			}
+		},
+		{
+			"name": "Dealmaker",
+			"rarity": "rare",
+			"mana_cost": "{7}",
+			"type": "Artifact — Equipment",
+			"collector_number": "258",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/166.png"
+			}
+		},
+		{
+			"name": "Devilknife",
+			"rarity": "common",
+			"mana_cost": "{7}",
+			"type": "Artifact — Equipment",
+			"collector_number": "259",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/167.png"
+			}
+		},
+		{
+			"name": "Fiendly Visage",
+			"rarity": "common",
+			"mana_cost": "{3}",
+			"type": "Artifact",
+			"collector_number": "260",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/168.png"
+			}
+		},
+		{
+			"name": "Jevilstail",
+			"rarity": "common",
+			"mana_cost": "{5}",
+			"type": "Artifact — Equipment",
+			"collector_number": "261",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/169.png"
+			}
+		},
+		{
+			"name": "Petal Dance",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U}{B}",
+			"type": "Enchantment — Saga",
+			"collector_number": "240",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/170.png"
+			}
+		},
+		{
+			"name": "Puppet Scarf",
+			"rarity": "rare",
+			"mana_cost": "{4}",
+			"type": "Artifact — Equipment",
+			"collector_number": "262",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/171.png"
+			}
+		},
+		{
+			"name": "Shadow Mantle",
+			"rarity": "uncommon",
+			"mana_cost": "{5}",
+			"type": "Artifact — Equipment",
+			"collector_number": "263",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/172.png"
+			}
+		},
+		{
+			"name": "Terakota",
+			"rarity": "common",
+			"mana_cost": "{4}",
+			"type": "Artifact Creature — Darkner Contruct",
+			"collector_number": "264",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/173.png"
+			}
+		},
+		{
+			"name": "Bountiful Promenade",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "265",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/174.png"
+			}
+		},
+		{
+			"name": "Yellow's Hat",
+			"rarity": "uncommon",
+			"mana_cost": "{5}{G}{W}",
+			"type": "Artifact — Equipment",
+			"collector_number": "252",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/175.png"
+			}
+		},
+		{
+			"name": "Luxury Suite",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "269",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/176.png"
+			}
+		},
+		{
+			"name": "Morphic Pool",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "270",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/177.png"
+			}
+		},
+		{
+			"name": "Mountain",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Mountain",
+			"collector_number": "284",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/178.png"
+			}
+		},
+		{
+			"name": "Plains",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Plains",
+			"collector_number": "281",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/179.png"
+			}
+		},
+		{
+			"name": "Rejuvinating Springs",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "271",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/180.png"
+			}
+		},
+		{
+			"name": "Sea of Clouds",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "274",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/181.png"
+			}
+		},
+		{
+			"name": "Spectator Seating",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "275",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/182.png"
+			}
+		},
+		{
+			"name": "Spire Garden",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "276",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/183.png"
+			}
+		},
+		{
+			"name": "Training Center",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "277",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/184.png"
+			}
+		},
+		{
+			"name": "Vault of Champions",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "280",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/185.png"
+			}
+		},
+		{
+			"name": "Undergrowth Stadium",
+			"rarity": "rare",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "279",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/186.png"
+			}
+		},
+		{
+			"name": "Swamp",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Basic Land — Swamp",
+			"collector_number": "283",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/187.png"
+			}
+		},
+		{
+			"name": "Starwalker",
+			"rarity": "uncommon",
+			"mana_cost": "{3}",
+			"type": "Creature — Darkner",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/188.png"
+			}
+		},
+		{
+			"name": "Battle for Card Castle",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B}",
+			"type": "Battle — Boss",
+			"collector_number": "87",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://improvdm66.github.io/sets/DTR-files/img/189_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/189_front.png"
+			}
+		},
+		{
+			"name": "Queen Battle",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}{W}",
+			"type": "Battle — Boss",
+			"collector_number": "27",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://improvdm66.github.io/sets/DTR-files/img/191_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/191_front.png"
+			}
+		},
+		{
+			"name": "Giga Queen Fight",
+			"rarity": "uncommon",
+			"mana_cost": "{U}{R}{W}",
+			"type": "Battle — Boss",
+			"collector_number": "229",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://improvdm66.github.io/sets/DTR-files/img/193_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/193_front.png"
+			}
+		},
+		{
+			"name": "Tenna Fight",
+			"rarity": "uncommon",
+			"mana_cost": "{5}",
+			"type": "Battle — Boss",
+			"collector_number": "6",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://improvdm66.github.io/sets/DTR-files/img/195_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/195_front.png"
+			}
+		},
+		{
+			"name": "Fight With The Knight",
+			"rarity": "rare",
+			"mana_cost": "{3}{B}{B}",
+			"type": "Battle — Boss",
+			"collector_number": "99",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://improvdm66.github.io/sets/DTR-files/img/197_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/197_front.png"
+			}
+		},
+		{
+			"name": "Gerson Fight",
+			"rarity": "rare",
+			"mana_cost": "{2}{G}{G}",
+			"type": "Battle — Boss",
+			"collector_number": "186",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://improvdm66.github.io/sets/DTR-files/img/199_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/199_front.png"
+			}
+		},
+		{
+			"name": "Fight for Family",
+			"rarity": "mythic",
+			"mana_cost": "{2}{W}{U}{B}{R}{G}",
+			"type": "Battle — Boss",
+			"collector_number": "226",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://improvdm66.github.io/sets/DTR-files/img/201_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/201_front.png"
+			}
+		},
+		{
+			"name": "Fight For Idol",
+			"rarity": "rare",
+			"mana_cost": "{2}{U}{U}",
+			"type": "Battle — Boss",
+			"collector_number": "56",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://improvdm66.github.io/sets/DTR-files/img/203_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/203_front.png"
+			}
+		},
+		{
+			"name": "The Path Of Strength",
+			"rarity": "rare",
+			"mana_cost": "{3}{B}{B}",
+			"type": "Battle — Boss",
+			"collector_number": "109",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://improvdm66.github.io/sets/DTR-files/img/205_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/205_front.png"
+			}
+		},
+		{
+			"name": "Gerson, Young Mentor",
+			"rarity": "rare",
+			"mana_cost": "{1}{G}{G}",
+			"type": "Legendary Creature — Turtle Scholar",
+			"collector_number": "188",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/207.png"
+			}
+		},
+		{
+			"name": "Kris, Reluctant Host",
+			"rarity": "rare",
+			"mana_cost": "{1}{B}{B}",
+			"type": "Legendary Creature — Human Hero",
+			"collector_number": "103",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/208.png"
+			}
+		},
+		{
+			"name": "Ralsei, Definitely Normal",
+			"rarity": "rare",
+			"mana_cost": "{1}{W}",
+			"type": "Legendary Creature — Goat Hero",
+			"collector_number": "28",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/209.png"
+			}
+		},
+		{
+			"name": "Clover Fight",
+			"rarity": "rare",
+			"mana_cost": "{2}{W}{W}",
+			"type": "Battle — Boss",
+			"collector_number": "11",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://improvdm66.github.io/sets/DTR-files/img/210_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/210_front.png"
+			}
+		},
+		{
+			"name": "Berdly, Light Nerd",
+			"rarity": "rare",
+			"mana_cost": "{2}{U}",
+			"type": "Legendary Creature — Bird Hero",
+			"collector_number": "47",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/211.png"
+			}
+		},
+		{
+			"name": "Noelle, Star Pupil",
+			"rarity": "rare",
+			"mana_cost": "{2}{W}{U}",
+			"type": "Legendary Creature — Elk Hero",
+			"collector_number": "236",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/212.png"
+			}
+		},
+		{
+			"name": "Susie, Rebelious Nature",
+			"rarity": "rare",
+			"mana_cost": "{2}{R}",
+			"type": "Legendary Creature — Dinosaur Hero",
+			"collector_number": "162",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/213.png"
+			}
+		},
+		{
+			"name": "Toriel, Schoolyard Mentor",
+			"rarity": "rare",
+			"mana_cost": "{1}{W}{W}",
+			"type": "Creature — Goat Advisor",
+			"collector_number": "41",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/215.png"
+			}
+		},
+		{
+			"name": "Fight with The Dark $!? Squad",
+			"rarity": "rare",
+			"mana_cost": "{2}{G}{G}",
+			"type": "Battle — Boss",
+			"collector_number": "182",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://improvdm66.github.io/sets/DTR-files/img/216_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/216_front.png"
+			}
+		},
+		{
+			"name": "Your Dads My Best Friend",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{G}",
+			"type": "Enchantment — Aura",
+			"collector_number": "217",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/218.png"
+			}
+		},
+		{
+			"name": "Mutual Regrowth",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}",
+			"type": "Sorcery",
+			"collector_number": "206",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/219.png"
+			}
+		},
+		{
+			"name": "Shattering Reality",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}",
+			"type": "Instant",
+			"collector_number": "155",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/220.png"
+			}
+		},
+		{
+			"name": "Leaving The Barrier",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{B}",
+			"type": "Sorcery",
+			"collector_number": "104",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/221.png"
+			}
+		},
+		{
+			"name": "Unveiled Power",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}{R}",
+			"type": "Enchantment — Aura",
+			"collector_number": "167",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/222.png"
+			}
+		},
+		{
+			"name": "Fireshock",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}{R}",
+			"type": "Instant",
+			"collector_number": "139",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/223.png"
+			}
+		},
+		{
+			"name": "What Remains in Shadow",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B}{B}",
+			"type": "Sorcery",
+			"collector_number": "127",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/224.png"
+			}
+		},
+		{
+			"name": "There you are!",
+			"rarity": "uncommon",
+			"mana_cost": "{U}",
+			"type": "Instant",
+			"collector_number": "82",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/225.png"
+			}
+		},
+		{
+			"name": "A Prince's Hope",
+			"rarity": "rare",
+			"mana_cost": "{3}{U}{U}{U}",
+			"type": "Sorcery",
+			"collector_number": "75",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/226.png"
+			}
+		},
+		{
+			"name": "Snowgrave",
+			"rarity": "rare",
+			"mana_cost": "{2}{B}{B}",
+			"type": "Instant",
+			"collector_number": "119",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/227.png"
+			}
+		},
+		{
+			"name": "Lightners Live",
+			"rarity": "rare",
+			"mana_cost": "{2}{U}{U}",
+			"type": "Enchantment — Saga",
+			"collector_number": "64",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/228.png"
+			}
+		},
+		{
+			"name": "Selfish Wants",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}{W}",
+			"type": "Sorcery",
+			"collector_number": "34",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/229.png"
+			}
+		},
+		{
+			"name": "Fight In The Dark",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}{B}{B}",
+			"type": "Battle — Boss",
+			"collector_number": "98",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://improvdm66.github.io/sets/DTR-files/img/230_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/230_front.png"
+			}
+		},
+		{
+			"name": "Sans, New Guy",
+			"rarity": "uncommon",
+			"mana_cost": "{4}",
+			"type": "Legendary Creature — Skeleton Waiter",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/232.png"
+			}
+		},
+		{
+			"name": "Bloxer",
+			"rarity": "uncommon",
+			"mana_cost": "{5}",
+			"type": "Creature — Darkner Warrior",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/233.png"
+			}
+		},
+		{
+			"name": "Castle Town",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "266",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/234.png"
+			}
+		},
+		{
+			"name": "Cyber City",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "267",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/235.png"
+			}
+		},
+		{
+			"name": "TV World",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "278",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/236.png"
+			}
+		},
+		{
+			"name": "Sanctuary",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "272",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/237.png"
+			}
+		},
+		{
+			"name": "The Garden",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "268",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/238.png"
+			}
+		},
+		{
+			"name": "Winglade",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W}{W}",
+			"type": "Creature — Angel Darkner",
+			"collector_number": "43",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/239.png"
+			}
+		},
+		{
+			"name": "Healsmith Apprentice",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W}",
+			"type": "Creature — Darkner Samurai",
+			"collector_number": "16",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/240.png"
+			}
+		},
+		{
+			"name": "Joyous Memory",
+			"rarity": "rare",
+			"mana_cost": "{2}{W}{W}",
+			"type": "Creature — Darkner Spirit",
+			"collector_number": "19",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/241.png"
+			}
+		},
+		{
+			"name": "Monster Movie",
+			"rarity": "uncommon",
+			"mana_cost": "{G}",
+			"type": "Sorcery",
+			"collector_number": "202",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/242.png"
+			}
+		},
+		{
+			"name": "Rudy Holiday, Bed Bound",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}",
+			"type": "Legendary Creature — Deer Noble",
+			"collector_number": "32",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/243.png"
+			}
+		},
+		{
+			"name": "Carol Holiday, Always Scowling",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B}",
+			"type": "Legendary Creature — Deer Noble",
+			"collector_number": "88",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/244.png"
+			}
+		},
+		{
+			"name": "The Holiday House",
+			"rarity": "rare",
+			"mana_cost": "{2}{W}",
+			"type": "Enchantment",
+			"collector_number": "17",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/245.png"
+			}
+		},
+		{
+			"name": "The Mikes",
+			"rarity": "mythic",
+			"mana_cost": "{3}{R}{R}{R}",
+			"type": "Legendary Creature — Darkner Performer",
+			"collector_number": "147",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/246.png"
+			}
+		},
+		{
+			"name": "Goulden Sam",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{R}",
+			"type": "Artifact — Vehicle",
+			"collector_number": "140",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/247.png"
+			}
+		},
+		{
+			"name": "Tasque Manager",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{W}{W}",
+			"type": "Creature — Cat",
+			"collector_number": "39",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/248.png"
+			}
+		},
+		{
+			"name": "Ambyu-Lance",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}{R}",
+			"type": "Creature — Darkner Nurse",
+			"collector_number": "130",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/249.png"
+			}
+		},
+		{
+			"name": "Lanino, Weather Man",
+			"rarity": "rare",
+			"mana_cost": "{2}{R}",
+			"type": "Legendary Creature — Sun Darkner Performer",
+			"collector_number": "146",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/250.png"
+			}
+		},
+		{
+			"name": "Elnina, Weather Woman",
+			"rarity": "rare",
+			"mana_cost": "{2}{U}{U}",
+			"type": "Legendary Creature — Cloud Darkner Performer",
+			"collector_number": "54",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/251.png"
+			}
+		},
+		{
+			"name": "Shuttah",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}",
+			"type": "Creature — Darkner Performer",
+			"collector_number": "157",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/252.png"
+			}
+		},
+		{
+			"name": "Zapper",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}",
+			"type": "Creature — Darkner Performer",
+			"collector_number": "171",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/253.png"
+			}
+		},
+		{
+			"name": "Trashy",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G}",
+			"type": "Creature — Darkner",
+			"collector_number": "215",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/254.png"
+			}
+		},
+		{
+			"name": "Guei",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}{U}",
+			"type": "Creature — Darkner Spirit",
+			"collector_number": "59",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/255.png"
+			}
+		},
+		{
+			"name": "Balthizard",
+			"rarity": "rare",
+			"mana_cost": "{2}{W}{W}",
+			"type": "Artifact Creature — Darkner Turtle",
+			"collector_number": "7",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/256.png"
+			}
+		},
+		{
+			"name": "Miss Mizzle",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}{U}",
+			"type": "Creature — Spirit",
+			"collector_number": "67",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/257.png"
+			}
+		},
+		{
+			"name": "Sound Priests",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}{B}",
+			"type": "Creature — Darkner Cleric",
+			"collector_number": "121",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/258.png"
+			}
+		},
+		{
+			"name": "Netskie",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B}",
+			"type": "Creature — Fox Rogue",
+			"collector_number": "108",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/259.png"
+			}
+		},
+		{
+			"name": "Hopschef",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}{G}",
+			"type": "Creature — Darkner Chef",
+			"collector_number": "192",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/260.png"
+			}
+		},
+		{
+			"name": "The Feather",
+			"rarity": "rare",
+			"mana_cost": "{2}{G}{G}",
+			"type": "Enchantment",
+			"collector_number": "180",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/261.png"
+			}
+		},
+		{
+			"name": "Mantis Dancer",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}{G}",
+			"type": "Creature — Insect Darkner Warrior",
+			"collector_number": "201",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/262.png"
+			}
+		},
+		{
+			"name": "Haunting The Narrative",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}",
+			"type": "Instant",
+			"collector_number": "14",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/263.png"
+			}
+		},
+		{
+			"name": "Maus",
+			"rarity": "common",
+			"mana_cost": "{1}{W}",
+			"type": "Creature — Rat",
+			"collector_number": "21",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://improvdm66.github.io/sets/DTR-files/img/264_back.png"
+				}
+			},
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/264_front.png"
+			}
+		},
+		{
+			"name": "Sleepover!!",
+			"rarity": "rare",
+			"mana_cost": "{1}{G}{G}",
+			"type": "Instant",
+			"collector_number": "212",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/266.png"
+			}
+		},
+		{
+			"name": "Road Rage",
+			"rarity": "rare",
+			"mana_cost": "{2}{R}{R}{R}",
+			"type": "Sorcery",
+			"collector_number": "151",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/267.png"
+			}
+		},
+		{
+			"name": "Jarona!",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}{G}",
+			"type": "Sorcery",
+			"collector_number": "195",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/268.png"
+			}
+		},
+		{
+			"name": "Inflict Gravity",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}",
+			"type": "Instant",
+			"collector_number": "62",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/269.png"
+			}
+		},
+		{
+			"name": "Alphys",
+			"rarity": "rare",
+			"mana_cost": "{1}{G}{G}",
+			"type": "Legendary Creature — Dinosaur Monster Scientist",
+			"collector_number": "172",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/270.png"
+			}
+		},
+		{
+			"name": "Inflict Bravery",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}{W}",
+			"type": "Instant",
+			"collector_number": "18",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/271.png"
+			}
+		},
+		{
+			"name": "Inflict Guard",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G}",
+			"type": "",
+			"collector_number": "194",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/272.png"
+			}
+		},
+		{
+			"name": "Inflict Gun",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{R}{R}",
+			"type": "Instant",
+			"collector_number": "142",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/273.png"
+			}
+		},
+		{
+			"name": "'Sans",
+			"rarity": "uncommon",
+			"mana_cost": "",
+			"type": "Land",
+			"collector_number": "273",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/274.png"
+			}
+		},
+		{
+			"name": "Soulless Hunch",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}",
+			"type": "Instant",
+			"collector_number": "120",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/275.png"
+			}
+		},
+		{
+			"name": "Pizzapants",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{W}{W}",
+			"type": "Creature — Monster Citizen",
+			"collector_number": "25",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/276.png"
+			}
+		},
+		{
+			"name": "Random Encounter",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}{W}",
+			"type": "Instant",
+			"collector_number": "31",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/277.png"
+			}
+		},
+		{
+			"name": "Split Up",
+			"rarity": "rare",
+			"mana_cost": "{1}{W}{W}",
+			"type": "Sorcery",
+			"collector_number": "37",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/278.png"
+			}
+		},
+		{
+			"name": "Ralsei's Idea",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{W}",
+			"type": "Instant",
+			"collector_number": "30",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/279.png"
+			}
+		},
+		{
+			"name": "Temmie",
+			"rarity": "rare",
+			"mana_cost": "{2}{U}",
+			"type": "Creature — Cat Citizen",
+			"collector_number": "81",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/280.png"
+			}
+		},
+		{
+			"name": "Napstablook, Lonely Deputy",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}{U}",
+			"type": "Legendary Creature — Spirit Officer",
+			"collector_number": "71",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/281.png"
+			}
+		},
+		{
+			"name": "Mystery Man",
+			"rarity": "mythic",
+			"mana_cost": "{3}{U}{U}{U}",
+			"type": "Legendary Creature — Man",
+			"collector_number": "69",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/282.png"
+			}
+		},
+		{
+			"name": "Blazing Guest",
+			"rarity": "common",
+			"mana_cost": "{2}{R}{R}",
+			"type": "Creature — Elemental Monster Citizen",
+			"collector_number": "134",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/283.png"
+			}
+		},
+		{
+			"name": "The Vessel",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}{B}",
+			"type": "Creature — Human Incarnation",
+			"collector_number": "126",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/284.png"
+			}
+		},
+		{
+			"name": "Mouse with the really big hat.",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}{G}",
+			"type": "Creature — Rat Civilian",
+			"collector_number": "204",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/285.png"
+			}
+		},
+		{
+			"name": "Froggit",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}{G}",
+			"type": "Creature — Frog Monster Civilian",
+			"collector_number": "184",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/286.png"
+			}
+		},
+		{
+			"name": "Rowdy Inmates",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{B}",
+			"type": "Creature — Dog",
+			"collector_number": "114",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/287.png"
+			}
+		},
+		{
+			"name": "Inflict Rails",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{B}{B}",
+			"type": "Instant",
+			"collector_number": "100",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/288.png"
+			}
+		},
+		{
+			"name": "Retired Royal Guards",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G}",
+			"type": "Creature — Monster Knight",
+			"collector_number": "209",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/289.png"
+			}
+		},
+		{
+			"name": "Ice Wolf",
+			"rarity": "uncommon",
+			"mana_cost": "{3}{G}",
+			"type": "Creature — Monster Wolf Employee",
+			"collector_number": "193",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/290.png"
+			}
+		},
+		{
+			"name": "Pot Archer",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{G}{G}",
+			"type": "Artifact Creature — Construct Darkner Warrior",
+			"collector_number": "207",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/291.png"
+			}
+		},
+		{
+			"name": "Onion San",
+			"rarity": "rare",
+			"mana_cost": "{1}{U}{U}",
+			"type": "Creature — Octopus",
+			"collector_number": "72",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/292.png"
+			}
+		},
+		{
+			"name": "Nail Hand lady",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{U}",
+			"type": "Creature — Monster Citizen",
+			"collector_number": "70",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/293.png"
+			}
+		},
+		{
+			"name": "Clam dude",
+			"rarity": "uncommon",
+			"mana_cost": "{2}{U}",
+			"type": "Creature — Clam Monster Citizen",
+			"collector_number": "52",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/294.png"
+			}
+		},
+		{
+			"name": "Werewerewire",
+			"rarity": "rare",
+			"mana_cost": "{U}",
+			"type": "Creature — Darkner Citizen",
+			"collector_number": "86",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/295.png"
+			}
+		},
+		{
+			"name": "Ralsei's Dummy",
+			"rarity": "rare",
+			"mana_cost": "{1}{G}",
+			"type": "Creature — Construct Monster",
+			"collector_number": "208",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/296.png"
+			}
+		},
+		{
+			"name": "Business Guy",
+			"rarity": "uncommon",
+			"mana_cost": "{1}{G}{G}",
+			"type": "Creature — Monster",
+			"collector_number": "174",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/297.png"
+			}
+		},
+		{
+			"name": "That Damn Dog",
+			"rarity": "mythic",
+			"mana_cost": "{5}{R}{R}",
+			"type": "Legendary Creature — Dog Developer",
+			"collector_number": "165",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/298.png"
+			}
+		},
+		{
+			"name": "Top chef",
+			"rarity": "rare",
+			"mana_cost": "{3}{R}{R}",
+			"type": "Creature — Darkner Chef",
+			"collector_number": "166",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/299.png"
+			}
+		},
+		{
+			"name": "Mercy Route",
+			"rarity": "mythic",
+			"mana_cost": "{3}{W}{W}{W}",
+			"type": "Enchantment",
+			"collector_number": "22",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/300.png"
+			}
+		},
+		{
+			"name": "Save State",
+			"rarity": "mythic",
+			"mana_cost": "{1}{W}{W}",
+			"type": "Instant",
+			"collector_number": "33",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/301.png"
+			}
+		},
+		{
+			"name": "Festival Day preperation",
+			"rarity": "mythic",
+			"mana_cost": "{4}{G}{G}",
+			"type": "Enchantment — Saga",
+			"collector_number": "181",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/302.png"
+			}
+		},
+		{
+			"name": "Roaring Knight",
+			"rarity": "mythic",
+			"mana_cost": "{4}{B}{B}",
+			"type": "Legendary Creature — Incarnation Knight",
+			"collector_number": "113",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/303.png"
+			}
+		},
+		{
+			"name": "True Smorgasborg",
+			"rarity": "mythic",
+			"mana_cost": "{3}{G}{G}{G}",
+			"type": "Creature — Darkner",
+			"collector_number": "216",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/304.png"
+			}
+		},
+		{
+			"name": "Kris and Susie, Chaotic Duo",
+			"rarity": "mythic",
+			"mana_cost": "{2}{B}{R}{G}",
+			"type": "Legendary Creature — Monster Dinosaur Human Hero",
+			"collector_number": "234",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/305.png"
+			}
+		},
+		{
+			"name": "Friend",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Shadow",
+			"collector_number": "4",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/306.png"
+			}
+		},
+		{
+			"name": "Puzzle",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Artifact — Puzzle",
+			"collector_number": "7",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/307.png"
+			}
+		},
+		{
+			"name": "Treasure",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Artifact — Treasure",
+			"collector_number": "8",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/308.png"
+			}
+		},
+		{
+			"name": "Junk",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Artifact — Junk",
+			"collector_number": "6",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/309.png"
+			}
+		},
+		{
+			"name": "Food",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Artifact — Food",
+			"collector_number": "5",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/310.png"
+			}
+		},
+		{
+			"name": "Human Copy",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Human",
+			"collector_number": "2",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/311.png"
+			}
+		},
+		{
+			"name": "Spirit",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token Creature — Spirit",
+			"collector_number": "3",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/312.png"
+			}
+		},
+		{
+			"name": "Copy",
+			"rarity": "common",
+			"mana_cost": "",
+			"type": "Token",
+			"collector_number": "1",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/DTR-files/img/313.png"
+			}
+		}
+	]
+
+[rare(1)]
+	2 Chapter 4: Sanctuary
+	2 The Calm Field
+	2 A Gift From the Veil
+	2 Chapter 2: Cyber City
+	2 The Human's Tale
+	1 Weftwalking
+	2 Chapter 1: Duel of Dark Castles
+	2 Loss of Self
+	2 Secret Boss
+	1 The Roaring
+	2 The Titan's Rise
+	2 Thrilling Encore
+	2 A Tail of Hell Will Grow
+	2 Bonus Round
+	2 Chapter 3: World of Screens
+	2 Jevil, Finally Free
+	2 Stolen Strategy
+	2 Warrior Of The Sauce
+	2 Chapter 5: A Field of Pink and Gold
+	2 A Destined View
+	2 Blue, Sweet Truthsayer
+	2 Fight for Fame
+	1 Flowery's Scarf
+	1 Kris and Ralsei, Prophecy Bound
+	1 Noelle, Used Up
+	2 Orange, Brave Mouse
+	1 Queen, Cyber Overmistress
+	1 Spamton, Missed [[Shot]]
+	1 Susie and Lancer, Bad Guys
+	1 Susie and Ralsei, Castle Town Heroes
+	1 Tenna, CRT Let Loose
+	1 The Delta Warriors
+	2 Triple Trucies
+	2 Yellow, Self-Inflicted Justice
+	2 Dealmaker
+	2 Puppet Scarf
+	2 Bountiful Promenade
+	2 Luxury Suite
+	2 Morphic Pool
+	2 Rejuvinating Springs
+	2 Sea of Clouds
+	2 Spectator Seating
+	2 Spire Garden
+	2 Training Center
+	2 Vault of Champions
+	2 Undergrowth Stadium
+	2 Fight With The Knight
+	2 Gerson Fight
+	1 Fight for Family
+	2 Fight For Idol
+	2 The Path Of Strength
+	2 Gerson, Young Mentor
+	2 Kris, Reluctant Host
+	2 Ralsei, Definitely Normal
+	2 Clover Fight
+	2 Berdly, Light Nerd
+	2 Noelle, Star Pupil
+	2 Susie, Rebelious Nature
+	2 Toriel, Schoolyard Mentor
+	2 Fight with The Dark $!? Squad
+	2 A Prince's Hope
+	2 Snowgrave
+	2 Lightners Live
+	2 Joyous Memory
+	2 The Holiday House
+	1 The Mikes
+	2 Lanino, Weather Man
+	2 Elnina, Weather Woman
+	2 Balthizard
+	2 The Feather
+	2 Sleepover!!
+	2 Road Rage
+	2 Alphys
+	2 Split Up
+	2 Temmie
+	2 Napstablook, Lonely Deputy
+	1 Mystery Man
+	2 Onion San
+	2 Werewerewire
+	2 Ralsei's Dummy
+	1 That Damn Dog
+	2 Top chef
+	1 Mercy Route
+	1 Save State
+	1 Festival Day preperation
+	1 Roaring Knight
+	1 True Smorgasborg
+	1 Kris and Susie, Chaotic Duo
+[uncommon(3)]
+	4 Ralsei, Speed Bump
+	4 Watchful Kid
+	4 Addison Alley
+	4 Blue's Shoes
+	4 Curious Kid
+	4 Muscle Memory
+	4 The Place Where it Rained
+	4 Thrash Yourself
+	4 Battle For Identity
+	4 Dark Deal
+	4 Inner Demon
+	4 Quiet Kid
+	4 Bending The Rules
+	4 Green's Apron
+	4 Lancer, Sweet Ride
+	4 Rudinn Ranger
+	4 Shot In The Dark
+	4 Susie, Rough Student
+	4 Willful Peon
+	4 Something Borrowed
+	4 Duck Side Ride
+	4 Generous Patron
+	4 Gerson, Rough Teacher
+	4 Sports Kid
+	4 The Crowd Goes Wild
+	4 Alvin, Kind Priest
+	4 Aqua's Knife
+	4 Aqua, Impish Sprout
+	4 Asgore, Lost in Theory
+	4 Icey Handoff
+	4 K Round, Impenetrable
+	4 Lancer, Hench-Kid
+	4 Malius, Smith Head
+	4 Orange's Glove
+	4 Ramb, Too Much Knowledge
+	4 Seam, Scavenger Of Battle
+	4 Seth's Spectacles
+	4 Seth, Bookworm
+	4 Sound Of Justice, Facsimilie
+	4 Sweet Cap'n Cakes, Music Enthusiasts
+	4 Undyne, Late Night Responder
+	4 Axe Of Justice
+	4 Black Shard
+	4 Petal Dance
+	4 Shadow Mantle
+	4 Yellow's Hat
+	4 Starwalker
+	4 Battle for Card Castle
+	4 Queen Battle
+	4 Giga Queen Fight
+	4 Tenna Fight
+	4 Your Dads My Best Friend
+	4 Mutual Regrowth
+	4 Shattering Reality
+	4 Leaving The Barrier
+	4 Unveiled Power
+	4 Fireshock
+	4 What Remains in Shadow
+	4 There you are!
+	4 Selfish Wants
+	4 Fight In The Dark
+	4 Sans, New Guy
+	4 Bloxer
+	4 Castle Town
+	4 Cyber City
+	4 TV World
+	4 Sanctuary
+	4 The Garden
+	4 Winglade
+	4 Healsmith Apprentice
+	4 Monster Movie
+	4 Rudy Holiday, Bed Bound
+	4 Carol Holiday, Always Scowling
+	4 Goulden Sam
+	4 Tasque Manager
+	4 Ambyu-Lance
+	4 Shuttah
+	4 Zapper
+	4 Trashy
+	4 Guei
+	4 Miss Mizzle
+	4 Sound Priests
+	4 Netskie
+	4 Hopschef
+	4 Mantis Dancer
+	4 Haunting The Narrative
+	4 Jarona!
+	4 Inflict Gravity
+	4 Inflict Bravery
+	4 Inflict Guard
+	4 Inflict Gun
+	4 'Sans
+	4 Soulless Hunch
+	4 Pizzapants
+	4 Random Encounter
+	4 Ralsei's Idea
+	4 The Vessel
+	4 Mouse with the really big hat.
+	4 Froggit
+	4 Rowdy Inmates
+	4 Inflict Rails
+	4 Retired Royal Guards
+	4 Ice Wolf
+	4 Pot Archer
+	4 Nail Hand lady
+	4 Clam dude
+	4 Business Guy
+[common(6)]
+	8 Ponman
+	8 Stuck In The Bunker
+	8 A World Apart
+	8 Clerk Nurse
+	8 Fear of Deceit
+	8 Heal Prayer
+	8 Flying Saucer
+	8 Lost In Script
+	8 Mr. Elegance
+	8 Mr. Society
+	8 Politics Bear
+	8 Shattering Prophecy
+	8 Shino Beetle
+	8 Supportive Mother
+	8 Tasques
+	8 A Glue!
+	8 An Angel's Gift
+	8 Bibliox
+	8 Check
+	8 Fear of Fate
+	8 Huddle Up
+	8 Jigsaw Joe
+	8 Lost in The Drink
+	8 Loving Glow
+	8 Popup
+	8 Quiz Vortex
+	8 Shyren
+	8 Skip Dialogue
+	8 Soaring Show-Off
+	8 Sudden Nap
+	8 Water Cooler
+	8 Coaxed Truth
+	8 Dread Call
+	8 Dreams of a Better World
+	8 ERAM, Mantle Holder
+	8 Fan Favorite
+	8 Fear of Fatherly Hate
+	8 Feed The Swarm
+	8 Kaw Kaw
+	8 Mournful Decision
+	8 Proceed
+	8 Shadow Guy
+	8 Shadow Monster
+	8 The Lone Tree
+	8 Sheary
+	8 Titan Spawn
+	8 Wiccabel
+	8 Accidental Breakage
+	8 A Special Service
+	8 Antlion
+	8 Cuptain
+	8 Important Clerk
+	8 Jubilant Joyrider
+	8 Nubert, Beloved
+	8 Pain Of Spotlight
+	8 Pippins
+	8 Fear of Abandonment
+	8 Rude Buster
+	8 Rudinn
+	8 Susie's Idea
+	8 X-Slash
+	8 Block Tree
+	8 Car Guy
+	8 Fear of Smothering
+	8 Floradinn
+	8 Green, Kind Chef
+	8 Jockingston Grows The Beard
+	8 Knock Their Hats Off
+	8 Kooby
+	8 Leafling
+	8 Lost In The Field of Dreams
+	8 Moss Muncher
+	8 Ms. Boom
+	8 Ribbick
+	8 Shadow Of An Act Never Done
+	8 Smitten Cactus
+	8 The Green Rivers Flow
+	8 Fight For Freedom
+	8 King, Card Menace
+	8 Devilknife
+	8 Fiendly Visage
+	8 Jevilstail
+	8 Terakota
+	8 Maus
+	8 Blazing Guest
+[common | masterpiece(1)]
+	8 Ponman
+	8 Stuck In The Bunker
+	8 A World Apart
+	8 Clerk Nurse
+	8 Fear of Deceit
+	8 Heal Prayer
+	8 Flying Saucer
+	8 Lost In Script
+	8 Mr. Elegance
+	8 Mr. Society
+	8 Politics Bear
+	8 Shattering Prophecy
+	8 Shino Beetle
+	8 Supportive Mother
+	8 Tasques
+	8 A Glue!
+	8 An Angel's Gift
+	8 Bibliox
+	8 Check
+	8 Fear of Fate
+	8 Huddle Up
+	8 Jigsaw Joe
+	8 Lost in The Drink
+	8 Loving Glow
+	8 Popup
+	8 Quiz Vortex
+	8 Shyren
+	8 Skip Dialogue
+	8 Soaring Show-Off
+	8 Sudden Nap
+	8 Water Cooler
+	8 Coaxed Truth
+	8 Dread Call
+	8 Dreams of a Better World
+	8 ERAM, Mantle Holder
+	8 Fan Favorite
+	8 Fear of Fatherly Hate
+	8 Feed The Swarm
+	8 Kaw Kaw
+	8 Mournful Decision
+	8 Proceed
+	8 Shadow Guy
+	8 Shadow Monster
+	8 The Lone Tree
+	8 Sheary
+	8 Titan Spawn
+	8 Wiccabel
+	8 Accidental Breakage
+	8 A Special Service
+	8 Antlion
+	8 Cuptain
+	8 Important Clerk
+	8 Jubilant Joyrider
+	8 Nubert, Beloved
+	8 Pain Of Spotlight
+	8 Pippins
+	8 Fear of Abandonment
+	8 Rude Buster
+	8 Rudinn
+	8 Susie's Idea
+	8 X-Slash
+	8 Block Tree
+	8 Car Guy
+	8 Fear of Smothering
+	8 Floradinn
+	8 Green, Kind Chef
+	8 Jockingston Grows The Beard
+	8 Knock Their Hats Off
+	8 Kooby
+	8 Leafling
+	8 Lost In The Field of Dreams
+	8 Moss Muncher
+	8 Ms. Boom
+	8 Ribbick
+	8 Shadow Of An Act Never Done
+	8 Smitten Cactus
+	8 The Green Rivers Flow
+	8 Fight For Freedom
+	8 King, Card Menace
+	8 Devilknife
+	8 Fiendly Visage
+	8 Jevilstail
+	8 Terakota
+	8 Maus
+	8 Blazing Guest
+[foil(1)]
+	12 Ponman
+	12 Stuck In The Bunker
+	12 A World Apart
+	2 Chapter 4: Sanctuary
+	12 Clerk Nurse
+	12 Fear of Deceit
+	12 Heal Prayer
+	12 Flying Saucer
+	12 Lost In Script
+	12 Mr. Elegance
+	12 Mr. Society
+	12 Politics Bear
+	6 Ralsei, Speed Bump
+	12 Shattering Prophecy
+	12 Shino Beetle
+	12 Supportive Mother
+	12 Tasques
+	2 The Calm Field
+	6 Watchful Kid
+	2 A Gift From the Veil
+	12 A Glue!
+	6 Addison Alley
+	12 An Angel's Gift
+	12 Bibliox
+	6 Blue's Shoes
+	2 Chapter 2: Cyber City
+	12 Check
+	6 Curious Kid
+	12 Fear of Fate
+	12 Huddle Up
+	12 Jigsaw Joe
+	12 Lost in The Drink
+	12 Loving Glow
+	6 Muscle Memory
+	12 Popup
+	12 Quiz Vortex
+	12 Shyren
+	12 Skip Dialogue
+	12 Soaring Show-Off
+	12 Sudden Nap
+	2 The Human's Tale
+	6 The Place Where it Rained
+	6 Thrash Yourself
+	12 Water Cooler
+	1 Weftwalking
+	6 Battle For Identity
+	2 Chapter 1: Duel of Dark Castles
+	12 Coaxed Truth
+	6 Dark Deal
+	12 Dread Call
+	12 Dreams of a Better World
+	12 ERAM, Mantle Holder
+	12 Fan Favorite
+	12 Fear of Fatherly Hate
+	12 Feed The Swarm
+	6 Inner Demon
+	12 Kaw Kaw
+	2 Loss of Self
+	12 Mournful Decision
+	12 Proceed
+	6 Quiet Kid
+	2 Secret Boss
+	12 Shadow Guy
+	12 Shadow Monster
+	12 The Lone Tree
+	12 Sheary
+	1 The Roaring
+	2 The Titan's Rise
+	2 Thrilling Encore
+	12 Titan Spawn
+	12 Wiccabel
+	12 Accidental Breakage
+	12 A Special Service
+	12 Antlion
+	2 A Tail of Hell Will Grow
+	6 Bending The Rules
+	2 Bonus Round
+	2 Chapter 3: World of Screens
+	12 Cuptain
+	6 Green's Apron
+	12 Important Clerk
+	2 Jevil, Finally Free
+	12 Jubilant Joyrider
+	6 Lancer, Sweet Ride
+	12 Nubert, Beloved
+	12 Pain Of Spotlight
+	12 Pippins
+	12 Fear of Abandonment
+	12 Rude Buster
+	12 Rudinn
+	6 Rudinn Ranger
+	6 Shot In The Dark
+	2 Stolen Strategy
+	12 Susie's Idea
+	6 Susie, Rough Student
+	2 Warrior Of The Sauce
+	6 Willful Peon
+	12 X-Slash
+	12 Block Tree
+	6 Something Borrowed
+	12 Car Guy
+	2 Chapter 5: A Field of Pink and Gold
+	6 Duck Side Ride
+	12 Fear of Smothering
+	6 Generous Patron
+	12 Floradinn
+	6 Gerson, Rough Teacher
+	12 Green, Kind Chef
+	12 Jockingston Grows The Beard
+	12 Knock Their Hats Off
+	12 Kooby
+	12 Leafling
+	12 Lost In The Field of Dreams
+	12 Moss Muncher
+	12 Ms. Boom
+	12 Ribbick
+	12 Shadow Of An Act Never Done
+	12 Smitten Cactus
+	6 Sports Kid
+	6 The Crowd Goes Wild
+	12 The Green Rivers Flow
+	2 A Destined View
+	6 Alvin, Kind Priest
+	6 Aqua's Knife
+	6 Aqua, Impish Sprout
+	6 Asgore, Lost in Theory
+	2 Blue, Sweet Truthsayer
+	2 Fight for Fame
+	12 Fight For Freedom
+	1 Flowery's Scarf
+	6 Icey Handoff
+	6 K Round, Impenetrable
+	12 King, Card Menace
+	1 Kris and Ralsei, Prophecy Bound
+	6 Lancer, Hench-Kid
+	6 Malius, Smith Head
+	1 Noelle, Used Up
+	6 Orange's Glove
+	2 Orange, Brave Mouse
+	1 Queen, Cyber Overmistress
+	6 Ramb, Too Much Knowledge
+	6 Seam, Scavenger Of Battle
+	6 Seth's Spectacles
+	6 Seth, Bookworm
+	6 Sound Of Justice, Facsimilie
+	1 Spamton, Missed [[Shot]]
+	1 Susie and Lancer, Bad Guys
+	1 Susie and Ralsei, Castle Town Heroes
+	6 Sweet Cap'n Cakes, Music Enthusiasts
+	1 Tenna, CRT Let Loose
+	1 The Delta Warriors
+	2 Triple Trucies
+	6 Undyne, Late Night Responder
+	2 Yellow, Self-Inflicted Justice
+	6 Axe Of Justice
+	6 Black Shard
+	2 Dealmaker
+	12 Devilknife
+	12 Fiendly Visage
+	12 Jevilstail
+	6 Petal Dance
+	2 Puppet Scarf
+	6 Shadow Mantle
+	12 Terakota
+	2 Bountiful Promenade
+	6 Yellow's Hat
+	2 Luxury Suite
+	2 Morphic Pool
+	2 Rejuvinating Springs
+	2 Sea of Clouds
+	2 Spectator Seating
+	2 Spire Garden
+	2 Training Center
+	2 Vault of Champions
+	2 Undergrowth Stadium
+	6 Starwalker
+	6 Battle for Card Castle
+	6 Queen Battle
+	6 Giga Queen Fight
+	6 Tenna Fight
+	2 Fight With The Knight
+	2 Gerson Fight
+	1 Fight for Family
+	2 Fight For Idol
+	2 The Path Of Strength
+	2 Gerson, Young Mentor
+	2 Kris, Reluctant Host
+	2 Ralsei, Definitely Normal
+	2 Clover Fight
+	2 Berdly, Light Nerd
+	2 Noelle, Star Pupil
+	2 Susie, Rebelious Nature
+	2 Toriel, Schoolyard Mentor
+	2 Fight with The Dark $!? Squad
+	6 Your Dads My Best Friend
+	6 Mutual Regrowth
+	6 Shattering Reality
+	6 Leaving The Barrier
+	6 Unveiled Power
+	6 Fireshock
+	6 What Remains in Shadow
+	6 There you are!
+	2 A Prince's Hope
+	2 Snowgrave
+	2 Lightners Live
+	6 Selfish Wants
+	6 Fight In The Dark
+	6 Sans, New Guy
+	6 Bloxer
+	6 Castle Town
+	6 Cyber City
+	6 TV World
+	6 Sanctuary
+	6 The Garden
+	6 Winglade
+	6 Healsmith Apprentice
+	2 Joyous Memory
+	6 Monster Movie
+	6 Rudy Holiday, Bed Bound
+	6 Carol Holiday, Always Scowling
+	2 The Holiday House
+	1 The Mikes
+	6 Goulden Sam
+	6 Tasque Manager
+	6 Ambyu-Lance
+	2 Lanino, Weather Man
+	2 Elnina, Weather Woman
+	6 Shuttah
+	6 Zapper
+	6 Trashy
+	6 Guei
+	2 Balthizard
+	6 Miss Mizzle
+	6 Sound Priests
+	6 Netskie
+	6 Hopschef
+	2 The Feather
+	6 Mantis Dancer
+	6 Haunting The Narrative
+	12 Maus
+	2 Sleepover!!
+	2 Road Rage
+	6 Jarona!
+	6 Inflict Gravity
+	2 Alphys
+	6 Inflict Bravery
+	6 Inflict Guard
+	6 Inflict Gun
+	6 'Sans
+	6 Soulless Hunch
+	6 Pizzapants
+	6 Random Encounter
+	2 Split Up
+	6 Ralsei's Idea
+	2 Temmie
+	2 Napstablook, Lonely Deputy
+	1 Mystery Man
+	12 Blazing Guest
+	6 The Vessel
+	6 Mouse with the really big hat.
+	6 Froggit
+	6 Rowdy Inmates
+	6 Inflict Rails
+	6 Retired Royal Guards
+	6 Ice Wolf
+	6 Pot Archer
+	2 Onion San
+	6 Nail Hand lady
+	6 Clam dude
+	2 Werewerewire
+	2 Ralsei's Dummy
+	6 Business Guy
+	1 That Damn Dog
+	2 Top chef
+	1 Mercy Route
+	1 Save State
+	1 Festival Day preperation
+	1 Roaring Knight
+	1 True Smorgasborg
+	1 Kris and Susie, Chaotic Duo
+[wildcard(1)]
+	6 Ponman
+	6 Stuck In The Bunker
+	6 A World Apart
+	7 Chapter 4: Sanctuary
+	6 Clerk Nurse
+	6 Fear of Deceit
+	6 Heal Prayer
+	6 Flying Saucer
+	6 Lost In Script
+	6 Mr. Elegance
+	6 Mr. Society
+	6 Politics Bear
+	15 Ralsei, Speed Bump
+	6 Shattering Prophecy
+	6 Shino Beetle
+	6 Supportive Mother
+	6 Tasques
+	7 The Calm Field
+	15 Watchful Kid
+	7 A Gift From the Veil
+	6 A Glue!
+	15 Addison Alley
+	6 An Angel's Gift
+	6 Bibliox
+	15 Blue's Shoes
+	7 Chapter 2: Cyber City
+	6 Check
+	15 Curious Kid
+	6 Fear of Fate
+	6 Huddle Up
+	6 Jigsaw Joe
+	6 Lost in The Drink
+	6 Loving Glow
+	15 Muscle Memory
+	6 Popup
+	6 Quiz Vortex
+	6 Shyren
+	6 Skip Dialogue
+	6 Soaring Show-Off
+	6 Sudden Nap
+	7 The Human's Tale
+	15 The Place Where it Rained
+	15 Thrash Yourself
+	6 Water Cooler
+	4 Weftwalking
+	15 Battle For Identity
+	7 Chapter 1: Duel of Dark Castles
+	6 Coaxed Truth
+	15 Dark Deal
+	6 Dread Call
+	6 Dreams of a Better World
+	6 ERAM, Mantle Holder
+	6 Fan Favorite
+	6 Fear of Fatherly Hate
+	6 Feed The Swarm
+	15 Inner Demon
+	6 Kaw Kaw
+	7 Loss of Self
+	6 Mournful Decision
+	6 Proceed
+	15 Quiet Kid
+	7 Secret Boss
+	6 Shadow Guy
+	6 Shadow Monster
+	6 The Lone Tree
+	6 Sheary
+	4 The Roaring
+	7 The Titan's Rise
+	7 Thrilling Encore
+	6 Titan Spawn
+	6 Wiccabel
+	6 Accidental Breakage
+	6 A Special Service
+	6 Antlion
+	7 A Tail of Hell Will Grow
+	15 Bending The Rules
+	7 Bonus Round
+	7 Chapter 3: World of Screens
+	6 Cuptain
+	15 Green's Apron
+	6 Important Clerk
+	7 Jevil, Finally Free
+	6 Jubilant Joyrider
+	15 Lancer, Sweet Ride
+	6 Nubert, Beloved
+	6 Pain Of Spotlight
+	6 Pippins
+	6 Fear of Abandonment
+	6 Rude Buster
+	6 Rudinn
+	15 Rudinn Ranger
+	15 Shot In The Dark
+	7 Stolen Strategy
+	6 Susie's Idea
+	15 Susie, Rough Student
+	7 Warrior Of The Sauce
+	15 Willful Peon
+	6 X-Slash
+	6 Block Tree
+	15 Something Borrowed
+	6 Car Guy
+	7 Chapter 5: A Field of Pink and Gold
+	15 Duck Side Ride
+	6 Fear of Smothering
+	15 Generous Patron
+	6 Floradinn
+	15 Gerson, Rough Teacher
+	6 Green, Kind Chef
+	6 Jockingston Grows The Beard
+	6 Knock Their Hats Off
+	6 Kooby
+	6 Leafling
+	6 Lost In The Field of Dreams
+	6 Moss Muncher
+	6 Ms. Boom
+	6 Ribbick
+	6 Shadow Of An Act Never Done
+	6 Smitten Cactus
+	15 Sports Kid
+	15 The Crowd Goes Wild
+	6 The Green Rivers Flow
+	7 A Destined View
+	15 Alvin, Kind Priest
+	15 Aqua's Knife
+	15 Aqua, Impish Sprout
+	15 Asgore, Lost in Theory
+	7 Blue, Sweet Truthsayer
+	7 Fight for Fame
+	6 Fight For Freedom
+	4 Flowery's Scarf
+	15 Icey Handoff
+	15 K Round, Impenetrable
+	6 King, Card Menace
+	4 Kris and Ralsei, Prophecy Bound
+	15 Lancer, Hench-Kid
+	15 Malius, Smith Head
+	4 Noelle, Used Up
+	15 Orange's Glove
+	7 Orange, Brave Mouse
+	4 Queen, Cyber Overmistress
+	15 Ramb, Too Much Knowledge
+	15 Seam, Scavenger Of Battle
+	15 Seth's Spectacles
+	15 Seth, Bookworm
+	15 Sound Of Justice, Facsimilie
+	4 Spamton, Missed [[Shot]]
+	4 Susie and Lancer, Bad Guys
+	4 Susie and Ralsei, Castle Town Heroes
+	15 Sweet Cap'n Cakes, Music Enthusiasts
+	4 Tenna, CRT Let Loose
+	4 The Delta Warriors
+	7 Triple Trucies
+	15 Undyne, Late Night Responder
+	7 Yellow, Self-Inflicted Justice
+	15 Axe Of Justice
+	15 Black Shard
+	7 Dealmaker
+	6 Devilknife
+	6 Fiendly Visage
+	6 Jevilstail
+	15 Petal Dance
+	7 Puppet Scarf
+	15 Shadow Mantle
+	6 Terakota
+	7 Bountiful Promenade
+	15 Yellow's Hat
+	7 Luxury Suite
+	7 Morphic Pool
+	7 Rejuvinating Springs
+	7 Sea of Clouds
+	7 Spectator Seating
+	7 Spire Garden
+	7 Training Center
+	7 Vault of Champions
+	7 Undergrowth Stadium
+	15 Starwalker
+	15 Battle for Card Castle
+	15 Queen Battle
+	15 Giga Queen Fight
+	15 Tenna Fight
+	7 Fight With The Knight
+	7 Gerson Fight
+	4 Fight for Family
+	7 Fight For Idol
+	7 The Path Of Strength
+	7 Gerson, Young Mentor
+	7 Kris, Reluctant Host
+	7 Ralsei, Definitely Normal
+	7 Clover Fight
+	7 Berdly, Light Nerd
+	7 Noelle, Star Pupil
+	7 Susie, Rebelious Nature
+	7 Toriel, Schoolyard Mentor
+	7 Fight with The Dark $!? Squad
+	15 Your Dads My Best Friend
+	15 Mutual Regrowth
+	15 Shattering Reality
+	15 Leaving The Barrier
+	15 Unveiled Power
+	15 Fireshock
+	15 What Remains in Shadow
+	15 There you are!
+	7 A Prince's Hope
+	7 Snowgrave
+	7 Lightners Live
+	15 Selfish Wants
+	15 Fight In The Dark
+	15 Sans, New Guy
+	15 Bloxer
+	15 Castle Town
+	15 Cyber City
+	15 TV World
+	15 Sanctuary
+	15 The Garden
+	15 Winglade
+	15 Healsmith Apprentice
+	7 Joyous Memory
+	15 Monster Movie
+	15 Rudy Holiday, Bed Bound
+	15 Carol Holiday, Always Scowling
+	7 The Holiday House
+	4 The Mikes
+	15 Goulden Sam
+	15 Tasque Manager
+	15 Ambyu-Lance
+	7 Lanino, Weather Man
+	7 Elnina, Weather Woman
+	15 Shuttah
+	15 Zapper
+	15 Trashy
+	15 Guei
+	7 Balthizard
+	15 Miss Mizzle
+	15 Sound Priests
+	15 Netskie
+	15 Hopschef
+	7 The Feather
+	15 Mantis Dancer
+	15 Haunting The Narrative
+	6 Maus
+	7 Sleepover!!
+	7 Road Rage
+	15 Jarona!
+	15 Inflict Gravity
+	7 Alphys
+	15 Inflict Bravery
+	15 Inflict Guard
+	15 Inflict Gun
+	15 'Sans
+	15 Soulless Hunch
+	15 Pizzapants
+	15 Random Encounter
+	7 Split Up
+	15 Ralsei's Idea
+	7 Temmie
+	7 Napstablook, Lonely Deputy
+	4 Mystery Man
+	6 Blazing Guest
+	15 The Vessel
+	15 Mouse with the really big hat.
+	15 Froggit
+	15 Rowdy Inmates
+	15 Inflict Rails
+	15 Retired Royal Guards
+	15 Ice Wolf
+	15 Pot Archer
+	7 Onion San
+	15 Nail Hand lady
+	15 Clam dude
+	7 Werewerewire
+	7 Ralsei's Dummy
+	15 Business Guy
+	4 That Damn Dog
+	7 Top chef
+	4 Mercy Route
+	4 Save State
+	4 Festival Day preperation
+	4 Roaring Knight
+	4 True Smorgasborg
+	4 Kris and Susie, Chaotic Duo

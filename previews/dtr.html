@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<link rel="icon" type="image/png" href="../sets/dtr-files/icon.png"/>
+	<link rel="stylesheet" href="../resources/header.css">
+	<title>dtr visual preview</title>
+	<script title="root">
+		const rootPath = "..";
+	</script>
+	<style>
+		@font-face {
+			font-family: Beleren;
+			src: url('../resources/beleren.ttf');
+		}
+		body {
+			font-family: Arial, sans-serif;
+			margin: 0;
+			padding: 0;
+			overscroll-behavior: none;
+			background-size: cover;
+			background-attachment: fixed;
+		}
+		.main-content {
+			position: relative;
+			width: 100%;
+			float: left;
+			z-index: 2;
+			justify-items: center;
+		}
+		.sidebar {
+			position: sticky;
+			top: 0;
+			display: none;
+			text-align: center;
+			padding-right: 3%;
+			z-index: 1;
+			justify-items: center;
+		}
+		.sidebar-container {
+			width: 80%;
+			max-width: 375px;
+			position: relative;
+		}
+		.sidebar-h-img {
+			opacity: 0;
+			transform: rotateY(0deg) rotate(90deg);
+			position: absolute;
+			left: 10%;
+			top: 10%;
+			width: 85%;
+			border-radius: 3.733% / 2.677%;
+		}
+		.sidebar-img {
+			vertical-align: middle;
+			width: 100%;
+			border-radius: 3.733% / 2.677%;
+		}
+		.close-btn {
+			background: url('../img/close.png') no-repeat;
+			background-size: contain;
+			background-position: center;
+			width: 10%;
+			height: 10%;
+			border: none;
+			cursor: pointer;
+			position: absolute;
+			right: 4%;
+		}
+		.close-btn:hover {
+			background: url('../img/close-hover.png') no-repeat;
+			background-size: contain;
+			background-position: center;
+		}
+		.grid-container {
+			display: grid;
+			grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+			gap: 2px;
+			padding-left: 5%;
+			padding-right: 5%;
+			padding-bottom: 1%;
+			justify-items: center;
+			max-width: 1200px;
+		}
+		.grid-container img {
+			width: 100%;
+			height: auto;
+			display: block;
+			visibility: hidden;
+			cursor: pointer;
+			border-radius: 3.733% / 2.677%;
+		}
+		.banner {
+			width: 100%;
+			height: auto;
+			padding-top: 80px;
+			padding-bottom: 50px;
+		}
+		.logo {
+			display: block;
+			margin: auto;
+			max-width: 30%;
+			max-height: 320px;
+		}
+		.container {
+			position: relative;
+			width: 100%;
+		}
+		.container img {
+			width: 100%;
+			height: auto;
+			border-radius: 3.733% / 2.677%;
+		}
+		.flip-btn {
+			background: url('../img/flip.png') no-repeat;
+			background-size: contain;
+			background-position: center;
+			width: 15%;
+			height: 11%;
+			cursor: pointer;
+			border: none;
+			position: absolute;
+			left: 50%;
+			top: 48%;
+			transform: translate(-50%, -50%);
+			opacity: 0.5;
+		}
+		.flip-btn:hover {
+			background: url('../img/flip-hover.png') no-repeat;
+			background-size: contain;
+			background-position: center;
+		}
+		.dropdown {
+			background: rgba(23, 23, 23, 0.8);
+			border-radius: 8px;
+			position: absolute;
+			left: 5%;
+			width: fit-content;
+			max-width: 90%;
+			margin: 20px 0;
+			padding: 5px 0;
+			display: grid;
+			grid-template-columns: 1fr;
+			z-index: 3;
+		}
+		.dropdown .set-bar {
+			font-family: Beleren;
+			font-size: 20px;
+			text-decoration: none;
+			color: #e3e3e3;
+			display: flex;
+			gap: 10px;
+			align-items: center;
+			padding: 0 12px;
+			margin: 5px;
+		}
+		.dropdown .set-bar:hover {
+			background: rgba(163, 163, 163, 0.5);
+			color: #f3f3f3;
+		}
+		.dropdown .set-bar img {
+			width: 32px;
+		}
+		.dropdown .inactive {
+			height: 0px;
+			overflow: hidden;
+			margin: 0px 5px;
+		}
+		.preload-hidden {
+			display: none;
+		}
+		.addenda-container {
+			text-align: center;
+			width: fit-content;
+			max-width: 1200px;
+			padding: 0 5%;
+		}
+		/* This is here to enable the stickiness in a Float environment. I don't know why it works but it does */
+		.footer {
+			clear: both;
+		}
+	</style>
+</head>
+<body>
+	<img class="preload-hidden" src="../img/dot.png" />
+	<img class="preload-hidden" src="../sets/dtr-files/logo.png" />
+	<img class="preload-hidden" src="../sets/dtr-files/icon.png" />
+		<div class="header">
+		<div class="search-grid">
+			<a onclick="window.location.href = rootPath + '/'"><img class="sg-logo" id="header-banner"></a>
+			<img class="sg-icon" id="header-search" onclick="goToSearch()">
+			<div style="position: relative; width: 100%;">
+				<input type="text" inputmode="search" placeholder="Search ..." name="search" id="search" spellcheck="false" autocomplete="off" autocorrect="off" spellcheck="false">
+				<div id="tag-dropdown" style="display: none; position: absolute; top: 100%; left: 0; width: 100%; background: white; border: 1px solid #d5d9d9; z-index: 1000; max-height: 200px; overflow-y: auto; color: black; box-shadow: 0 4px 8px rgba(0,0,0,0.1);"></div>
+			</div>
+			<a onclick="window.location.href = rootPath + '/all-sets'"><img id="header-sets" class="sg-icon">Sets</a>
+			<a id="header-articles-link" onclick="window.location.href = rootPath + '/all-articles'" style="display: none;"><img id="header-articles" class="sg-icon">Articles</a>
+			<a id="header-decks-link" onclick="window.location.href = rootPath + '/decks'" style="display: none;"><img id="header-decks" class="sg-icon">Decks</a>
+			<a onclick="window.location.href = rootPath + '/deckbuilder'"><img id="header-deckbuilder" class="sg-icon">Deckbuilder</a>
+			<a onclick="randomCard()"><img id="header-random" class="sg-icon">Random</a>
+		</div>
+	</div>
+	<script>
+		document.addEventListener("DOMContentLoaded", function () {
+			document.getElementById("header-banner").src = rootPath + "/img/banner.png";
+			document.getElementById("header-search").src = rootPath + "/img/search.png";
+			document.getElementById("header-sets").src = rootPath + "/img/sets.png";
+			document.getElementById("header-articles").src = rootPath + "/img/articles.png";
+			document.getElementById("header-decks").src = rootPath + "/img/deck.png";
+			document.getElementById("header-deckbuilder").src = rootPath + "/img/deckbuilder.png";
+			document.getElementById("header-random").src = rootPath + "/img/random.png";
+
+			// Hide Articles if none exist
+			fetch(rootPath + '/all-articles.html', { method: 'HEAD' })
+				.then(response => {
+					if (response.ok) document.getElementById('header-articles-link').style.display = 'flex';
+				}).catch(() => {});
+
+			// Hide Decks if none exist
+			fetch(rootPath + '/decks.html', { method: 'HEAD' })
+				.then(response => {
+					if (response.ok) document.getElementById('header-decks-link').style.display = 'flex';
+				}).catch(() => {});
+		});
+
+		function goToSearch() {
+			window.location.href = rootPath + "/search";
+		}
+	</script>
+
+	<div class="dropdown" id="dropdown" onmouseenter="rolldown()" onmouseleave="rollup()">
+	
+		<a class="set-bar" href="../previews/dtr"><img src="../sets/dtr-files/icon.png">Deltarune Magic Set</a>
+	
+		</div>
+		<div class="banner">
+		<img class="logo" src="../sets/dtr-files/logo.png">
+		</div>
+		<div class="main-content" id="main-content">
+			<div class="grid-container">
+					<div class="container"><img loading="lazy" alt="sets\dtr-files\img\300.png" id="dtr_300" data-flag="@X" onclick="openSidebar('dtr_300',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\282.png" id="dtr_282" data-flag="@X" onclick="openSidebar('dtr_282',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\66.png" id="dtr_66" data-flag="@X" onclick="openSidebar('dtr_66',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\246.png" id="dtr_246" data-flag="@X" onclick="openSidebar('dtr_246',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\302.png" id="dtr_302" data-flag="@X" onclick="openSidebar('dtr_302',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\301.png" id="dtr_301" data-flag="@X" onclick="openSidebar('dtr_301',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\44.png" id="dtr_44" data-flag="@X" onclick="openSidebar('dtr_44',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\303.png" id="dtr_303" data-flag="@X" onclick="openSidebar('dtr_303',false)"></div>
+				<div class="container"><img loading="lazy" data-alt_src="sets\dtr-files\img\153_back.png" alt="sets\dtr-files\img\153_front.png" id="dtr_153" data-flag="@XD" onclick="openSidebar('dtr_153',false)"><button class="flip-btn" onclick="imgFlip('dtr_153')"></button></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\304.png" id="dtr_304" data-flag="@X" onclick="openSidebar('dtr_304',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\256.png" id="dtr_256" data-flag="@X" onclick="openSidebar('dtr_256',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\211.png" id="dtr_211" data-flag="@X" onclick="openSidebar('dtr_211',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\46.png" id="dtr_46" data-flag="@X" onclick="openSidebar('dtr_46',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\298.png" id="dtr_298" data-flag="@X" onclick="openSidebar('dtr_298',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\270.png" id="dtr_270" data-flag="@X" onclick="openSidebar('dtr_270',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\17.png" id="dtr_17" data-flag="@X" onclick="openSidebar('dtr_17',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\25.png" id="dtr_25" data-flag="@X" onclick="openSidebar('dtr_25',false)"></div>
+				<div class="container"><img loading="lazy" data-alt_src="sets\dtr-files\img\197_back.png" alt="sets\dtr-files\img\197_front.png" id="dtr_197" data-flag="@XD" onclick="openSidebar('dtr_197',true)"><button class="flip-btn" onclick="imgFlip('dtr_197')"></button></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\78.png" id="dtr_78" data-flag="@X" onclick="openSidebar('dtr_78',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\103.png" id="dtr_103" data-flag="@X" onclick="openSidebar('dtr_103',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\3.png" id="dtr_3" data-flag="@X" onclick="openSidebar('dtr_3',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\251.png" id="dtr_251" data-flag="@X" onclick="openSidebar('dtr_251',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\208.png" id="dtr_208" data-flag="@X" onclick="openSidebar('dtr_208',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\79.png" id="dtr_79" data-flag="@X" onclick="openSidebar('dtr_79',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\261.png" id="dtr_261" data-flag="@X" onclick="openSidebar('dtr_261',false)"></div>
+				<div class="container"><img loading="lazy" data-alt_src="sets\dtr-files\img\210_back.png" alt="sets\dtr-files\img\210_front.png" id="dtr_210" data-flag="@XD" onclick="openSidebar('dtr_210',true)"><button class="flip-btn" onclick="imgFlip('dtr_210')"></button></div>
+				<div class="container"><img loading="lazy" data-alt_src="sets\dtr-files\img\203_back.png" alt="sets\dtr-files\img\203_front.png" id="dtr_203" data-flag="@XD" onclick="openSidebar('dtr_203',true)"><button class="flip-btn" onclick="imgFlip('dtr_203')"></button></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\57.png" id="dtr_57" data-flag="@X" onclick="openSidebar('dtr_57',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\83.png" id="dtr_83" data-flag="@X" onclick="openSidebar('dtr_83',false)"></div>
+				<div class="container"><img loading="lazy" data-alt_src="sets\dtr-files\img\216_back.png" alt="sets\dtr-files\img\216_front.png" id="dtr_216" data-flag="@XD" onclick="openSidebar('dtr_216',true)"><button class="flip-btn" onclick="imgFlip('dtr_216')"></button></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\245.png" id="dtr_245" data-flag="@X" onclick="openSidebar('dtr_245',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\19.png" id="dtr_19" data-flag="@X" onclick="openSidebar('dtr_19',false)"></div>
+				<div class="container"><img loading="lazy" data-alt_src="sets\dtr-files\img\205_back.png" alt="sets\dtr-files\img\205_front.png" id="dtr_205" data-flag="@XD" onclick="openSidebar('dtr_205',true)"><button class="flip-btn" onclick="imgFlip('dtr_205')"></button></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\250.png" id="dtr_250" data-flag="@X" onclick="openSidebar('dtr_250',false)"></div>
+				<div class="container"><img loading="lazy" data-alt_src="sets\dtr-files\img\199_back.png" alt="sets\dtr-files\img\199_front.png" id="dtr_199" data-flag="@XD" onclick="openSidebar('dtr_199',true)"><button class="flip-btn" onclick="imgFlip('dtr_199')"></button></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\241.png" id="dtr_241" data-flag="@X" onclick="openSidebar('dtr_241',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\40.png" id="dtr_40" data-flag="@X" onclick="openSidebar('dtr_40',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\61.png" id="dtr_61" data-flag="@X" onclick="openSidebar('dtr_61',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\267.png" id="dtr_267" data-flag="@X" onclick="openSidebar('dtr_267',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\207.png" id="dtr_207" data-flag="@X" onclick="openSidebar('dtr_207',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\209.png" id="dtr_209" data-flag="@X" onclick="openSidebar('dtr_209',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\228.png" id="dtr_228" data-flag="@X" onclick="openSidebar('dtr_228',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\227.png" id="dtr_227" data-flag="@X" onclick="openSidebar('dtr_227',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\94.png" id="dtr_94" data-flag="@X" onclick="openSidebar('dtr_94',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\296.png" id="dtr_296" data-flag="@X" onclick="openSidebar('dtr_296',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\278.png" id="dtr_278" data-flag="@X" onclick="openSidebar('dtr_278',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\281.png" id="dtr_281" data-flag="@X" onclick="openSidebar('dtr_281',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\75.png" id="dtr_75" data-flag="@X" onclick="openSidebar('dtr_75',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\213.png" id="dtr_213" data-flag="@X" onclick="openSidebar('dtr_213',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\266.png" id="dtr_266" data-flag="@X" onclick="openSidebar('dtr_266',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\215.png" id="dtr_215" data-flag="@X" onclick="openSidebar('dtr_215',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\292.png" id="dtr_292" data-flag="@X" onclick="openSidebar('dtr_292',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\69.png" id="dtr_69" data-flag="@X" onclick="openSidebar('dtr_69',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\299.png" id="dtr_299" data-flag="@X" onclick="openSidebar('dtr_299',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\297.png" id="dtr_297" data-flag="@X" onclick="openSidebar('dtr_297',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\263.png" id="dtr_263" data-flag="@X" onclick="openSidebar('dtr_263',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\226.png" id="dtr_226" data-flag="@X" onclick="openSidebar('dtr_226',false)"></div>
+				<div class="container"><img loading="lazy" data-alt_src="sets\dtr-files\img\67_back.png" alt="sets\dtr-files\img\67_front.png" id="dtr_67" data-flag="@XD" onclick="openSidebar('dtr_67',true)"><button class="flip-btn" onclick="imgFlip('dtr_67')"></button></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\97.png" id="dtr_97" data-flag="@X" onclick="openSidebar('dtr_97',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\122.png" id="dtr_122" data-flag="@X" onclick="openSidebar('dtr_122',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\240.png" id="dtr_240" data-flag="@X" onclick="openSidebar('dtr_240',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\280.png" id="dtr_280" data-flag="@X" onclick="openSidebar('dtr_280',false)"></div>
+				<div class="container"><img loading="lazy" data-alt_src="sets\dtr-files\img\189_back.png" alt="sets\dtr-files\img\189_front.png" id="dtr_189" data-flag="@XD" onclick="openSidebar('dtr_189',true)"><button class="flip-btn" onclick="imgFlip('dtr_189')"></button></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\249.png" id="dtr_249" data-flag="@X" onclick="openSidebar('dtr_249',false)"></div>
+				<div class="container"><img loading="lazy" data-alt_src="sets\dtr-files\img\104_back.png" alt="sets\dtr-files\img\104_front.png" id="dtr_104" data-flag="@XD" onclick="openSidebar('dtr_104',true)"><button class="flip-btn" onclick="imgFlip('dtr_104')"></button></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\271.png" id="dtr_271" data-flag="@X" onclick="openSidebar('dtr_271',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\295.png" id="dtr_295" data-flag="@X" onclick="openSidebar('dtr_295',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\244.png" id="dtr_244" data-flag="@X" onclick="openSidebar('dtr_244',false)"></div>
+				<div class="container"><img loading="lazy" data-alt_src="sets\dtr-files\img\45_back.png" alt="sets\dtr-files\img\45_front.png" id="dtr_45" data-flag="@XD" onclick="openSidebar('dtr_45',true)"><button class="flip-btn" onclick="imgFlip('dtr_45')"></button></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\286.png" id="dtr_286" data-flag="@X" onclick="openSidebar('dtr_286',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\276.png" id="dtr_276" data-flag="@X" onclick="openSidebar('dtr_276',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\21.png" id="dtr_21" data-flag="@X" onclick="openSidebar('dtr_21',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\48.png" id="dtr_48" data-flag="@X" onclick="openSidebar('dtr_48',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\77.png" id="dtr_77" data-flag="@X" onclick="openSidebar('dtr_77',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\107.png" id="dtr_107" data-flag="@X" onclick="openSidebar('dtr_107',false)"></div>
+				<div class="container"><img loading="lazy" data-alt_src="sets\dtr-files\img\191_back.png" alt="sets\dtr-files\img\191_front.png" id="dtr_191" data-flag="@XD" onclick="openSidebar('dtr_191',true)"><button class="flip-btn" onclick="imgFlip('dtr_191')"></button></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\24.png" id="dtr_24" data-flag="@X" onclick="openSidebar('dtr_24',false)"></div>
+				<div class="container"><img loading="lazy" data-alt_src="sets\dtr-files\img\230_back.png" alt="sets\dtr-files\img\230_front.png" id="dtr_230" data-flag="@XD" onclick="openSidebar('dtr_230',true)"><button class="flip-btn" onclick="imgFlip('dtr_230')"></button></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\223.png" id="dtr_223" data-flag="@X" onclick="openSidebar('dtr_223',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\109.png" id="dtr_109" data-flag="@X" onclick="openSidebar('dtr_109',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\12.png" id="dtr_12" data-flag="@X" onclick="openSidebar('dtr_12',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\294.png" id="dtr_294" data-flag="@X" onclick="openSidebar('dtr_294',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\288.png" id="dtr_288" data-flag="@X" onclick="openSidebar('dtr_288',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\247.png" id="dtr_247" data-flag="@X" onclick="openSidebar('dtr_247',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\81.png" id="dtr_81" data-flag="@X" onclick="openSidebar('dtr_81',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\279.png" id="dtr_279" data-flag="@X" onclick="openSidebar('dtr_279',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\27.png" id="dtr_27" data-flag="@X" onclick="openSidebar('dtr_27',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\55.png" id="dtr_55" data-flag="@X" onclick="openSidebar('dtr_55',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\273.png" id="dtr_273" data-flag="@X" onclick="openSidebar('dtr_273',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\260.png" id="dtr_260" data-flag="@X" onclick="openSidebar('dtr_260',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\277.png" id="dtr_277" data-flag="@X" onclick="openSidebar('dtr_277',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\255.png" id="dtr_255" data-flag="@X" onclick="openSidebar('dtr_255',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\221.png" id="dtr_221" data-flag="@X" onclick="openSidebar('dtr_221',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\85.png" id="dtr_85" data-flag="@X" onclick="openSidebar('dtr_85',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\290.png" id="dtr_290" data-flag="@X" onclick="openSidebar('dtr_290',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\243.png" id="dtr_243" data-flag="@X" onclick="openSidebar('dtr_243',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\269.png" id="dtr_269" data-flag="@X" onclick="openSidebar('dtr_269',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\259.png" id="dtr_259" data-flag="@X" onclick="openSidebar('dtr_259',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\92.png" id="dtr_92" data-flag="@X" onclick="openSidebar('dtr_92',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\272.png" id="dtr_272" data-flag="@X" onclick="openSidebar('dtr_272',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\229.png" id="dtr_229" data-flag="@X" onclick="openSidebar('dtr_229',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\257.png" id="dtr_257" data-flag="@X" onclick="openSidebar('dtr_257',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\60.png" id="dtr_60" data-flag="@X" onclick="openSidebar('dtr_60',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\220.png" id="dtr_220" data-flag="@X" onclick="openSidebar('dtr_220',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\268.png" id="dtr_268" data-flag="@X" onclick="openSidebar('dtr_268',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\248.png" id="dtr_248" data-flag="@X" onclick="openSidebar('dtr_248',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\33.png" id="dtr_33" data-flag="@X" onclick="openSidebar('dtr_33',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\287.png" id="dtr_287" data-flag="@X" onclick="openSidebar('dtr_287',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\93.png" id="dtr_93" data-flag="@X" onclick="openSidebar('dtr_93',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\262.png" id="dtr_262" data-flag="@X" onclick="openSidebar('dtr_262',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\18.png" id="dtr_18" data-flag="@X" onclick="openSidebar('dtr_18',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\293.png" id="dtr_293" data-flag="@X" onclick="openSidebar('dtr_293',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\275.png" id="dtr_275" data-flag="@X" onclick="openSidebar('dtr_275',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\252.png" id="dtr_252" data-flag="@X" onclick="openSidebar('dtr_252',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\242.png" id="dtr_242" data-flag="@X" onclick="openSidebar('dtr_242',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\239.png" id="dtr_239" data-flag="@X" onclick="openSidebar('dtr_239',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\41.png" id="dtr_41" data-flag="@X" onclick="openSidebar('dtr_41',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\258.png" id="dtr_258" data-flag="@X" onclick="openSidebar('dtr_258',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\101.png" id="dtr_101" data-flag="@X" onclick="openSidebar('dtr_101',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\285.png" id="dtr_285" data-flag="@X" onclick="openSidebar('dtr_285',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\4.png" id="dtr_4" data-flag="@X" onclick="openSidebar('dtr_4',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\225.png" id="dtr_225" data-flag="@X" onclick="openSidebar('dtr_225',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\284.png" id="dtr_284" data-flag="@X" onclick="openSidebar('dtr_284',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\96.png" id="dtr_96" data-flag="@X" onclick="openSidebar('dtr_96',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\219.png" id="dtr_219" data-flag="@X" onclick="openSidebar('dtr_219',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\5.png" id="dtr_5" data-flag="@X" onclick="openSidebar('dtr_5',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\42.png" id="dtr_42" data-flag="@X" onclick="openSidebar('dtr_42',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\224.png" id="dtr_224" data-flag="@X" onclick="openSidebar('dtr_224',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\222.png" id="dtr_222" data-flag="@X" onclick="openSidebar('dtr_222',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\291.png" id="dtr_291" data-flag="@X" onclick="openSidebar('dtr_291',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\7.png" id="dtr_7" data-flag="@X" onclick="openSidebar('dtr_7',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\22.png" id="dtr_22" data-flag="@X" onclick="openSidebar('dtr_22',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\47.png" id="dtr_47" data-flag="@X" onclick="openSidebar('dtr_47',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\98.png" id="dtr_98" data-flag="@X" onclick="openSidebar('dtr_98',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\289.png" id="dtr_289" data-flag="@X" onclick="openSidebar('dtr_289',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\6.png" id="dtr_6" data-flag="@X" onclick="openSidebar('dtr_6',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\23.png" id="dtr_23" data-flag="@X" onclick="openSidebar('dtr_23',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\49.png" id="dtr_49" data-flag="@X" onclick="openSidebar('dtr_49',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\253.png" id="dtr_253" data-flag="@X" onclick="openSidebar('dtr_253',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\121.png" id="dtr_121" data-flag="@X" onclick="openSidebar('dtr_121',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\8.png" id="dtr_8" data-flag="@X" onclick="openSidebar('dtr_8',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\26.png" id="dtr_26" data-flag="@X" onclick="openSidebar('dtr_26',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\50.png" id="dtr_50" data-flag="@X" onclick="openSidebar('dtr_50',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\72.png" id="dtr_72" data-flag="@X" onclick="openSidebar('dtr_72',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\254.png" id="dtr_254" data-flag="@X" onclick="openSidebar('dtr_254',false)"></div>
+				<div class="container"><img loading="lazy" data-alt_src="sets\dtr-files\img\264_back.png" alt="sets\dtr-files\img\264_front.png" id="dtr_264" data-flag="@XD" onclick="openSidebar('dtr_264',false)"><button class="flip-btn" onclick="imgFlip('dtr_264')"></button></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\28.png" id="dtr_28" data-flag="@X" onclick="openSidebar('dtr_28',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\51.png" id="dtr_51" data-flag="@X" onclick="openSidebar('dtr_51',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\74.png" id="dtr_74" data-flag="@X" onclick="openSidebar('dtr_74',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\218.png" id="dtr_218" data-flag="@X" onclick="openSidebar('dtr_218',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\9.png" id="dtr_9" data-flag="@X" onclick="openSidebar('dtr_9',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\20.png" id="dtr_20" data-flag="@X" onclick="openSidebar('dtr_20',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\52.png" id="dtr_52" data-flag="@X" onclick="openSidebar('dtr_52',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\283.png" id="dtr_283" data-flag="@X" onclick="openSidebar('dtr_283',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\100.png" id="dtr_100" data-flag="@X" onclick="openSidebar('dtr_100',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\10.png" id="dtr_10" data-flag="@X" onclick="openSidebar('dtr_10',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\29.png" id="dtr_29" data-flag="@X" onclick="openSidebar('dtr_29',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\53.png" id="dtr_53" data-flag="@X" onclick="openSidebar('dtr_53',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\80.png" id="dtr_80" data-flag="@X" onclick="openSidebar('dtr_80',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\102.png" id="dtr_102" data-flag="@X" onclick="openSidebar('dtr_102',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\11.png" id="dtr_11" data-flag="@X" onclick="openSidebar('dtr_11',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\30.png" id="dtr_30" data-flag="@X" onclick="openSidebar('dtr_30',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\54.png" id="dtr_54" data-flag="@X" onclick="openSidebar('dtr_54',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\89.png" id="dtr_89" data-flag="@X" onclick="openSidebar('dtr_89',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\106.png" id="dtr_106" data-flag="@X" onclick="openSidebar('dtr_106',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\13.png" id="dtr_13" data-flag="@X" onclick="openSidebar('dtr_13',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\31.png" id="dtr_31" data-flag="@X" onclick="openSidebar('dtr_31',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\56.png" id="dtr_56" data-flag="@X" onclick="openSidebar('dtr_56',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\82.png" id="dtr_82" data-flag="@X" onclick="openSidebar('dtr_82',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\108.png" id="dtr_108" data-flag="@X" onclick="openSidebar('dtr_108',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\14.png" id="dtr_14" data-flag="@X" onclick="openSidebar('dtr_14',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\32.png" id="dtr_32" data-flag="@X" onclick="openSidebar('dtr_32',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\64.png" id="dtr_64" data-flag="@X" onclick="openSidebar('dtr_64',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\84.png" id="dtr_84" data-flag="@X" onclick="openSidebar('dtr_84',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\110.png" id="dtr_110" data-flag="@X" onclick="openSidebar('dtr_110',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\15.png" id="dtr_15" data-flag="@X" onclick="openSidebar('dtr_15',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\34.png" id="dtr_34" data-flag="@X" onclick="openSidebar('dtr_34',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\58.png" id="dtr_58" data-flag="@X" onclick="openSidebar('dtr_58',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\86.png" id="dtr_86" data-flag="@X" onclick="openSidebar('dtr_86',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\123.png" id="dtr_123" data-flag="@X" onclick="openSidebar('dtr_123',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\16.png" id="dtr_16" data-flag="@X" onclick="openSidebar('dtr_16',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\35.png" id="dtr_35" data-flag="@X" onclick="openSidebar('dtr_35',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\59.png" id="dtr_59" data-flag="@X" onclick="openSidebar('dtr_59',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\87.png" id="dtr_87" data-flag="@X" onclick="openSidebar('dtr_87',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\111.png" id="dtr_111" data-flag="@X" onclick="openSidebar('dtr_111',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\2.png" id="dtr_2" data-flag="@X" onclick="openSidebar('dtr_2',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\36.png" id="dtr_36" data-flag="@X" onclick="openSidebar('dtr_36',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\62.png" id="dtr_62" data-flag="@X" onclick="openSidebar('dtr_62',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\88.png" id="dtr_88" data-flag="@X" onclick="openSidebar('dtr_88',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\112.png" id="dtr_112" data-flag="@X" onclick="openSidebar('dtr_112',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\37.png" id="dtr_37" data-flag="@X" onclick="openSidebar('dtr_37',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\63.png" id="dtr_63" data-flag="@X" onclick="openSidebar('dtr_63',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\90.png" id="dtr_90" data-flag="@X" onclick="openSidebar('dtr_90',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\113.png" id="dtr_113" data-flag="@X" onclick="openSidebar('dtr_113',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\38.png" id="dtr_38" data-flag="@X" onclick="openSidebar('dtr_38',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\65.png" id="dtr_65" data-flag="@X" onclick="openSidebar('dtr_65',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\91.png" id="dtr_91" data-flag="@X" onclick="openSidebar('dtr_91',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\114.png" id="dtr_114" data-flag="@X" onclick="openSidebar('dtr_114',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\39.png" id="dtr_39" data-flag="@X" onclick="openSidebar('dtr_39',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\70.png" id="dtr_70" data-flag="@X" onclick="openSidebar('dtr_70',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\73.png" id="dtr_73" data-flag="@X" onclick="openSidebar('dtr_73',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\115.png" id="dtr_115" data-flag="@X" onclick="openSidebar('dtr_115',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\43.png" id="dtr_43" data-flag="@X" onclick="openSidebar('dtr_43',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\71.png" id="dtr_71" data-flag="@X" onclick="openSidebar('dtr_71',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\95.png" id="dtr_95" data-flag="@X" onclick="openSidebar('dtr_95',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\116.png" id="dtr_116" data-flag="@X" onclick="openSidebar('dtr_116',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\99.png" id="dtr_99" data-flag="@X" onclick="openSidebar('dtr_99',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\117.png" id="dtr_117" data-flag="@X" onclick="openSidebar('dtr_117',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\118.png" id="dtr_118" data-flag="@X" onclick="openSidebar('dtr_118',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\119.png" id="dtr_119" data-flag="@X" onclick="openSidebar('dtr_119',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\120.png" id="dtr_120" data-flag="@X" onclick="openSidebar('dtr_120',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div id="gold" class="anchor"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\129.png" id="dtr_129" data-flag="@X" onclick="openSidebar('dtr_129',false)"></div>
+				<div class="container"><img loading="lazy" data-alt_src="sets\dtr-files\img\143_back.png" alt="sets\dtr-files\img\143_front.png" id="dtr_143" data-flag="@XD" onclick="openSidebar('dtr_143',false)"><button class="flip-btn" onclick="imgFlip('dtr_143')"></button></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\155.png" id="dtr_155" data-flag="@X" onclick="openSidebar('dtr_155',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\142.png" id="dtr_142" data-flag="@X" onclick="openSidebar('dtr_142',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\163.png" id="dtr_163" data-flag="@X" onclick="openSidebar('dtr_163',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\212.png" id="dtr_212" data-flag="@X" onclick="openSidebar('dtr_212',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\127.png" id="dtr_127" data-flag="@X" onclick="openSidebar('dtr_127',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\137.png" id="dtr_137" data-flag="@X" onclick="openSidebar('dtr_137',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\125.png" id="dtr_125" data-flag="@X" onclick="openSidebar('dtr_125',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\160.png" id="dtr_160" data-flag="@X" onclick="openSidebar('dtr_160',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\126.png" id="dtr_126" data-flag="@X" onclick="openSidebar('dtr_126',false)"></div>
+				<div class="container"><img loading="lazy" data-alt_src="sets\dtr-files\img\132_back.png" alt="sets\dtr-files\img\132_front.png" id="dtr_132" data-flag="@XD" onclick="openSidebar('dtr_132',true)"><button class="flip-btn" onclick="imgFlip('dtr_132')"></button></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\175.png" id="dtr_175" data-flag="@X" onclick="openSidebar('dtr_175',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\128.png" id="dtr_128" data-flag="@X" onclick="openSidebar('dtr_128',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\170.png" id="dtr_170" data-flag="@X" onclick="openSidebar('dtr_170',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\138.png" id="dtr_138" data-flag="@X" onclick="openSidebar('dtr_138',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\152.png" id="dtr_152" data-flag="@X" onclick="openSidebar('dtr_152',false)"></div>
+				<div class="container"><img loading="lazy" data-alt_src="sets\dtr-files\img\130_back.png" alt="sets\dtr-files\img\130_front.png" id="dtr_130" data-flag="@XD" onclick="openSidebar('dtr_130',true)"><button class="flip-btn" onclick="imgFlip('dtr_130')"></button></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\149.png" id="dtr_149" data-flag="@X" onclick="openSidebar('dtr_149',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\145.png" id="dtr_145" data-flag="@X" onclick="openSidebar('dtr_145',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\124.png" id="dtr_124" data-flag="@X" onclick="openSidebar('dtr_124',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\141.png" id="dtr_141" data-flag="@X" onclick="openSidebar('dtr_141',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\148.png" id="dtr_148" data-flag="@X" onclick="openSidebar('dtr_148',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\136.png" id="dtr_136" data-flag="@X" onclick="openSidebar('dtr_136',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\157.png" id="dtr_157" data-flag="@X" onclick="openSidebar('dtr_157',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\151.png" id="dtr_151" data-flag="@X" onclick="openSidebar('dtr_151',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\144.png" id="dtr_144" data-flag="@X" onclick="openSidebar('dtr_144',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\150.png" id="dtr_150" data-flag="@X" onclick="openSidebar('dtr_150',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\161.png" id="dtr_161" data-flag="@X" onclick="openSidebar('dtr_161',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\139.png" id="dtr_139" data-flag="@X" onclick="openSidebar('dtr_139',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\305.png" id="dtr_305" data-flag="@X" onclick="openSidebar('dtr_305',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\147.png" id="dtr_147" data-flag="@X" onclick="openSidebar('dtr_147',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\158.png" id="dtr_158" data-flag="@X" onclick="openSidebar('dtr_158',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\156.png" id="dtr_156" data-flag="@X" onclick="openSidebar('dtr_156',false)"></div>
+				<div class="container"><img loading="lazy" data-alt_src="sets\dtr-files\img\193_back.png" alt="sets\dtr-files\img\193_front.png" id="dtr_193" data-flag="@XD" onclick="openSidebar('dtr_193',true)"><button class="flip-btn" onclick="imgFlip('dtr_193')"></button></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\159.png" id="dtr_159" data-flag="@X" onclick="openSidebar('dtr_159',false)"></div>
+				<div class="container"><img loading="lazy" data-alt_src="sets\dtr-files\img\201_back.png" alt="sets\dtr-files\img\201_front.png" id="dtr_201" data-flag="@XD" onclick="openSidebar('dtr_201',true)"><button class="flip-btn" onclick="imgFlip('dtr_201')"></button></div>
+				<div class="container"><img loading="lazy" data-alt_src="sets\dtr-files\img\134_back.png" alt="sets\dtr-files\img\134_front.png" id="dtr_134" data-flag="@XD" onclick="openSidebar('dtr_134',false)"><button class="flip-btn" onclick="imgFlip('dtr_134')"></button></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div id="colorless" class="anchor"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\166.png" id="dtr_166" data-flag="@X" onclick="openSidebar('dtr_166',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\171.png" id="dtr_171" data-flag="@X" onclick="openSidebar('dtr_171',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\233.png" id="dtr_233" data-flag="@X" onclick="openSidebar('dtr_233',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\232.png" id="dtr_232" data-flag="@X" onclick="openSidebar('dtr_232',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\188.png" id="dtr_188" data-flag="@X" onclick="openSidebar('dtr_188',false)"></div>
+				<div class="container"><img loading="lazy" data-alt_src="sets\dtr-files\img\195_back.png" alt="sets\dtr-files\img\195_front.png" id="dtr_195" data-flag="@XD" onclick="openSidebar('dtr_195',true)"><button class="flip-btn" onclick="imgFlip('dtr_195')"></button></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\164.png" id="dtr_164" data-flag="@X" onclick="openSidebar('dtr_164',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\165.png" id="dtr_165" data-flag="@X" onclick="openSidebar('dtr_165',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\172.png" id="dtr_172" data-flag="@X" onclick="openSidebar('dtr_172',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\0.png" id="dtr_0" data-flag="@X" onclick="openSidebar('dtr_0',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\1.png" id="dtr_1" data-flag="@X" onclick="openSidebar('dtr_1',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\167.png" id="dtr_167" data-flag="@X" onclick="openSidebar('dtr_167',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\168.png" id="dtr_168" data-flag="@X" onclick="openSidebar('dtr_168',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\169.png" id="dtr_169" data-flag="@X" onclick="openSidebar('dtr_169',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\173.png" id="dtr_173" data-flag="@X" onclick="openSidebar('dtr_173',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div id="land" class="anchor"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\237.png" id="dtr_237" data-flag="@X" onclick="openSidebar('dtr_237',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\235.png" id="dtr_235" data-flag="@X" onclick="openSidebar('dtr_235',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\234.png" id="dtr_234" data-flag="@X" onclick="openSidebar('dtr_234',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\236.png" id="dtr_236" data-flag="@X" onclick="openSidebar('dtr_236',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\238.png" id="dtr_238" data-flag="@X" onclick="openSidebar('dtr_238',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\181.png" id="dtr_181" data-flag="@X" onclick="openSidebar('dtr_181',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\177.png" id="dtr_177" data-flag="@X" onclick="openSidebar('dtr_177',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\176.png" id="dtr_176" data-flag="@X" onclick="openSidebar('dtr_176',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\183.png" id="dtr_183" data-flag="@X" onclick="openSidebar('dtr_183',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\174.png" id="dtr_174" data-flag="@X" onclick="openSidebar('dtr_174',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\185.png" id="dtr_185" data-flag="@X" onclick="openSidebar('dtr_185',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\184.png" id="dtr_184" data-flag="@X" onclick="openSidebar('dtr_184',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\186.png" id="dtr_186" data-flag="@X" onclick="openSidebar('dtr_186',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\182.png" id="dtr_182" data-flag="@X" onclick="openSidebar('dtr_182',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\180.png" id="dtr_180" data-flag="@X" onclick="openSidebar('dtr_180',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\274.png" id="dtr_274" data-flag="@X" onclick="openSidebar('dtr_274',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\146.png" id="dtr_146" data-flag="@X" onclick="openSidebar('dtr_146',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\162.png" id="dtr_162" data-flag="@X" onclick="openSidebar('dtr_162',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\178.png" id="dtr_178" data-flag="@X" onclick="openSidebar('dtr_178',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\179.png" id="dtr_179" data-flag="@X" onclick="openSidebar('dtr_179',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\187.png" id="dtr_187" data-flag="@X" onclick="openSidebar('dtr_187',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div id="token" class="anchor"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\313.png" id="dtr_313" data-flag="@X" onclick="openSidebar('dtr_313',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\311.png" id="dtr_311" data-flag="@X" onclick="openSidebar('dtr_311',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\310.png" id="dtr_310" data-flag="@X" onclick="openSidebar('dtr_310',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\309.png" id="dtr_309" data-flag="@X" onclick="openSidebar('dtr_309',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\307.png" id="dtr_307" data-flag="@X" onclick="openSidebar('dtr_307',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\308.png" id="dtr_308" data-flag="@X" onclick="openSidebar('dtr_308',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\312.png" id="dtr_312" data-flag="@X" onclick="openSidebar('dtr_312',false)"></div>
+				<div class="container"><img loading="lazy" alt="sets\dtr-files\img\306.png" id="dtr_306" data-flag="@X" onclick="openSidebar('dtr_306',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\e.png" id="dtr_e" data-flag="@E" onclick="openSidebar('dtr_e',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+				<div class="container"><img loading="lazy" alt="img\er.png" id="dtr_er" data-flag="@E" onclick="openSidebar('dtr_er',false)"></div>
+	</div>
+	</div>
+	<div class="sidebar" id="sidebar">
+		<div class="sidebar-container">
+			<img id="sidebar_img" class="sidebar-img">
+			<img id="sidebar_h_img" class="sidebar-h-img">
+			<button class="flip-btn" id="sidebar-flip-btn" onclick="imgFlip('sidebar_img')"></button>
+		</div>
+		<button class="close-btn" onclick="closeSidebar()"></button>
+	</div>
+	<div class="footer"></div>
+
+	<script>
+	const delay = ms => new Promise(res => setTimeout(res, ms));
+		let specialchars = "";
+
+	document.addEventListener('DOMContentLoaded', async function() {
+		await fetch(rootPath + '/lists/all-cards.json')
+					.then(response => response.json())
+					.then(json => {
+						card_list = json;
+				}).catch(error => console.error('Error:', error));
+
+				await fetch(rootPath + '/resources/replacechars.txt')
+					.then(response => response.text())
+					.then(text => {
+						specialchars = text; 
+				}).catch(error => console.error('Error:', error));
+
+				card_list_arrayified = card_list.cards;
+
+				let all_tags = new Set();
+				card_list_arrayified.forEach(card => {
+					if (card.card_name) {
+						card.card_name = card.card_name.replace(/[\r\n]+/g, '').trim();
+					}
+					if (card.card_name2) {
+						card.card_name2 = card.card_name2.replace(/[\r\n]+/g, '').trim();
+					}
+					if (card.notes) {
+						const tagMatches = card.notes.matchAll(/!tag(?:<\w+>)?\s+([^\s\n\b]+)/g);
+						for (const match of tagMatches) {
+							all_tags.add(match[1].toLowerCase());
+						}
+					}
+				});
+
+				const searchInput = document.getElementById("search");
+				const tagDropdown = document.getElementById("tag-dropdown");
+
+				// Create a mirror element for position calculation
+				const mirror = document.createElement("div");
+				Object.assign(mirror.style, {
+					position: "absolute",
+					visibility: "hidden",
+					whiteSpace: "pre",
+					font: getComputedStyle(searchInput).font,
+					padding: "0", // No padding for pure text measurement
+					border: "none",
+					boxSizing: "content-box"
+				});
+				document.body.appendChild(mirror);
+
+				if (searchInput && tagDropdown) {
+					tagDropdown.style.width = "auto";
+					tagDropdown.style.minWidth = "75px";
+					tagDropdown.style.maxWidth = "300px";
+					tagDropdown.style.maxHeight = "200px";
+					tagDropdown.style.overflowY = "auto";
+
+					const updateDropdown = function() {
+						const value = searchInput.value;
+						const cursorPosition = searchInput.selectionStart;
+						
+						// Find the tag: prefix immediately preceding the cursor
+						const lastTagIndex = value.substring(0, cursorPosition).lastIndexOf("tag:");
+						
+						if (lastTagIndex !== -1) {
+							const queryStart = lastTagIndex + 4;
+							const query = value.substring(queryStart, cursorPosition);
+							
+							if (!query.includes(" ")) {
+								const filteredTags = Array.from(all_tags).filter(tag => tag.toLowerCase().startsWith(query.toLowerCase())).sort();
+								if (filteredTags.length > 0) {
+									tagDropdown.innerHTML = "";
+									filteredTags.forEach(tag => {
+										const div = document.createElement("div");
+										div.innerText = tag;
+										div.style.padding = "5px 10px";
+										div.style.cursor = "pointer";
+										div.style.whiteSpace = "nowrap";
+										div.onmouseover = () => div.style.background = "#f0f0f0";
+										div.onmouseout = () => div.style.background = "white";
+										div.onclick = () => {
+											const newValue = value.substring(0, queryStart) + tag + " " + value.substring(cursorPosition);
+											searchInput.value = newValue;
+											tagDropdown.style.display = "none";
+											searchInput.focus();
+											const newCursorPos = queryStart + tag.length + 1;
+											searchInput.setSelectionRange(newCursorPos, newCursorPos);
+										};
+										tagDropdown.appendChild(div);
+									});
+
+									// Calculate position
+									mirror.textContent = value.substring(0, lastTagIndex + 4);
+									const textWidth = mirror.getBoundingClientRect().width;
+									const inputPaddingLeft = parseFloat(getComputedStyle(searchInput).paddingLeft) || 0;
+									
+									tagDropdown.style.left = Math.min(textWidth + inputPaddingLeft, searchInput.offsetWidth - tagDropdown.offsetWidth) + "px";
+									tagDropdown.style.display = "block";
+									return;
+								}
+							}
+						}
+						tagDropdown.style.display = "none";
+					};
+
+					searchInput.addEventListener("input", updateDropdown);
+					searchInput.addEventListener("click", updateDropdown);
+					searchInput.addEventListener("keyup", updateDropdown);
+
+					document.addEventListener("click", function(e) {
+						if (e.target !== searchInput && e.target !== tagDropdown) {
+							tagDropdown.style.display = "none";
+						}
+					});
+				}
+
+		preloadImgs = document.getElementsByClassName('preload-hidden');
+
+		let images_loaded = [];
+
+		do {
+			await delay(100);
+			images_loaded = []
+			for (const img of preloadImgs)
+			{
+				images_loaded.push(isImageOk(img));
+			}
+		}
+		while (images_loaded.includes(false));
+
+		
+		loadImages();
+	});
+
+	function isImageOk(img) {
+		if (!img.complete || img.naturalWidth == 0) {
+			return false;
+		}
+
+		return true;
+	}
+
+	function loadImages() {
+		const images = document.querySelectorAll('.grid-container img');
+
+		images.forEach(img => {
+			const flag = img.getAttribute('data-flag');
+
+			if (flag === '@N') {
+				img.src = rootPath + '/img/card_back.png';
+				img.removeAttribute("onclick");
+				img.style.cursor = 'default';
+			}
+			else
+			{
+				img.src = rootPath + '/' + img.alt;
+				if (img.dataset.alt_src) {
+					img.dataset.alt_src = rootPath + '/' + img.dataset.alt_src;
+				}
+
+				if (flag === '@E') {
+					img.removeAttribute("onclick");
+					img.style.cursor = 'default';
+				}
+			}
+
+			img.style.visibility = 'visible';
+		});
+	}
+
+	window.addEventListener('resize', function(event) {
+		setSidebarTop();
+	}, true);
+
+	function setSidebarTop() {
+		let vh = Math.max(document.documentElement.clientHeight || 0, window.innerHeight || 0);
+		let sh = document.getElementById('sidebar').offsetHeight;
+		let height = 100 * ((vh - sh) / 2) / vh;
+		document.getElementById('sidebar').style.top = height + '%';
+	}
+
+	let horizontal = false;
+
+	function imgFlip(num) {
+		const img = document.getElementById(num);
+		const seconds = 0.2;
+		const rotated_img = document.getElementById('sidebar_h_img');
+
+        img.style.transition = seconds.toString() + "s";
+        img.style.transform = "rotateY(90deg)";
+
+        if (num == 'sidebar_img')
+		{
+			const sidebar_img = document.getElementById('sidebar_img');
+
+			if (horizontal)
+            {
+            	rotated_img.style.transition = seconds.toString() + "s";
+           		rotated_img.style.transform = "rotateY(90deg) rotate(90deg)";
+
+           		if (rotated_img.style.opacity != "0") {
+		            setTimeout(() => {
+		                rotated_img.style.opacity = "0";
+		                img.style.filter = "none";
+		            }, (seconds / 2) * 1000);
+		        }
+		        else {
+		        	setTimeout(() => {
+		                rotated_img.style.opacity = "1";
+		                img.style.filter = "blur(2px) brightness(0.7)";
+		            }, (seconds / 2) * 1000);
+		        }
+            }
+		}
+
+         setTimeout(function() {
+            tmp = document.getElementById(num).src;
+			document.getElementById(num).src = document.getElementById(num).dataset.alt_src;
+			document.getElementById(num).dataset.alt_src = tmp;
+
+            img.style.transition = seconds.toString() + "s";
+            img.style.transform = "rotateY(0deg)";
+
+            if (horizontal)
+            {
+            	rotated_img.style.transition = seconds.toString() + "s";
+           		rotated_img.style.transform = "rotateY(0deg) rotate(90deg)";
+            }
+        }, seconds * 1000);
+	}
+
+	function openSidebar(id, h = false) {
+		horizontal = h;
+		scroll_pct = window.scrollY / document.documentElement.scrollHeight;
+
+		document.getElementById('sidebar').style.display = 'grid';
+
+		const rotated_img = document.getElementById('sidebar_h_img');
+		const sidebar_img = document.getElementById('sidebar_img');
+
+		sidebar_img.style.transition = "none";
+		rotated_img.style.transition = "none";
+		sidebar_img.src = document.getElementById(id).src;
+		rotated_img.src = document.getElementById(id).src.replace("_back", "_front");
+
+		if (horizontal && !sidebar_img.src.includes("_back"))
+		{
+			rotated_img.style.opacity = "1";
+			sidebar_img.style.filter = "blur(2px) brightness(0.7)";
+		}
+		else
+		{
+			rotated_img.style.opacity = "0";
+			sidebar_img.style.filter = "";
+		}
+
+		if (document.getElementById(id).dataset.alt_src)
+		{
+			document.getElementById('sidebar_img').dataset.alt_src = document.getElementById(id).dataset.alt_src;
+			document.getElementById('sidebar-flip-btn').style.display = 'block';
+		}
+		else
+		{
+			delete document.getElementById('sidebar_img').dataset.alt_src;
+			document.getElementById('sidebar-flip-btn').style.display = 'none';
+		}
+		document.getElementById('main-content').style.width = '60%';
+
+		scroll_pos = scroll_pct * document.documentElement.scrollHeight;
+		window.scrollTo(window.scrollX, scroll_pos);
+		setSidebarTop();
+	}
+
+	function closeSidebar() {
+		scroll_pct = window.scrollY / document.documentElement.scrollHeight;
+
+		document.getElementById('sidebar').style.display = 'none';
+		document.getElementById('main-content').style.width = '100%';
+
+
+		scroll_pos = scroll_pct * document.documentElement.scrollHeight;
+		window.scrollTo(window.scrollX, scroll_pos);
+	}
+
+	function rolldown() {
+		dropdown.style.gridTemplateColumns = "repeat(3, 1fr)";
+		var sets = document.querySelectorAll('.inactive');
+		for(const set of sets)
+		{
+			set.style.height = "auto";
+			set.style.margin = "5px";
+		}
+	}
+
+	function rollup() {
+		dropdown.style.gridTemplateColumns = "1fr";
+		var sets = document.querySelectorAll('.inactive');
+		for(const set of sets)
+		{
+			set.style.height = "0px";
+			set.style.margin = "0px 5px";
+		}
+	}
+
+	document.getElementById("search").addEventListener("keypress", function(event) {
+		if (event.key === "Enter") {
+			event.preventDefault();
+			search();
+		}
+	});
+
+	function search() {
+		const url = new URL(rootPath + '/search', window.location.href.split('?')[0].split('/').slice(0, -1).join('/') + '/');
+		url.searchParams.append('search', document.getElementById("search").value);
+		window.location.href = url.pathname + url.search;
+	}
+
+		function randomCard() {
+				let i = Math.floor(Math.random() * (card_list_arrayified.length + 1));
+				let random_card = card_list_arrayified[i];
+
+				const url = new URL(rootPath + '/card', window.location.href.split('?')[0].split('/').slice(0, -1).join('/') + '/');
+				const params = {
+					set: random_card.set,
+					num: random_card.number,
+					name: random_card.card_name
+				}
+				for (const key in params) {
+					url.searchParams.append(key, params[key]);
+				}
+
+				window.location.href = url.pathname + url.search;
+			}
+	</script>
+</body>
+</html>
