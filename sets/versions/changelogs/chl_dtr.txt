@@ -1,4 +1,620 @@
-﻿VERSION 1 CHANGELOG
+﻿VERSION 2 CHANGELOG
+====================
+
+Top Chef added.
+Festival Day Preperation added.
+Susie and Noelle, Hometown Royalty added.
+
+Top chef removed.
+Festival Day preperation removed.
+
+Ponman
+
+Stuck In The Bunker
+
+A World Apart
+
+Chapter 4: Sanctuary
+
+Clerk Nurse
+
+Fear of Deceit
+
+Heal Prayer
+
+Flying Saucer
+
+Lost In Script
+
+Mr. Elegance
+
+Mr. Society
+
+Politics Bear
+flavor_text: [i]He sits in the lobby waiting for the mayor's office to open. Some may call him a lobbyist[/i] => [i]He sits in the lobby waiting for the mayor's office to open. Some may call him a lobbyist
+[/i]
+
+Ralsei, Speed Bump
+
+Shattering Prophecy
+
+Shino Beetle
+
+Supportive Mother
+
+Tasques
+
+The Calm Field
+
+Watchful Kid
+
+A Gift From the Veil
+
+A Glue!
+
+Addison Alley
+
+An Angel's Gift
+
+Bibliox
+
+Blue's Shoes
+
+Chapter 2: Cyber City
+
+Check
+
+Curious Kid
+
+Fear of Fate
+
+Huddle Up
+
+Jigsaw Joe
+
+Lost in The Drink
+
+Loving Glow
+
+Muscle Memory
+
+Popup
+
+Quiz Vortex
+
+Shyren
+
+Skip Dialogue
+
+Soaring Show-Off
+
+Sudden Nap
+
+The Human's Tale
+
+The Place Where it Rained
+
+Thrash Yourself
+
+Water Cooler
+
+Weftwalking
+
+Battle For Identity
+
+Chapter 1: Duel of Dark Castles
+
+Coaxed Truth
+
+Dark Deal
+
+Dread Call
+
+Dreams of a Better World
+
+ERAM, Mantle Holder
+
+Fan Favorite
+
+Fear of Fatherly Hate
+
+Feed The Swarm
+
+Inner Demon
+
+Kaw Kaw
+
+Loss of Self
+
+Mournful Decision
+
+Proceed
+
+Quiet Kid
+
+Secret Boss
+
+Shadow Guy
+
+Shadow Monster
+
+The Lone Tree
+
+Sheary
+
+The Roaring
+
+The Titan's Rise
+rules_text: [i](All players may attack or defend a Boss Battle. When it is defeated, the player who removed the last defense counter from it puts it onto the battlefield transformed under their control)[/i]
+When you cast this spell, create an emblem named “Climbing Gear” with “Creatures you control remove an extra defense counter from battles.” => [i](All players may attack or defend a Boss Battle. When it is defeated, the player who removed the last defense counter from it puts it onto the battlefield transformed under their control)[/i] 
+Assist [i](Another player can pay up to {5} of this spell's cost.)[/i]
+When you cast this spell, create an emblem named “Climbing Gear” with “Creatures you control remove an extra defense counter from battles.”
+
+Thrilling Encore
+
+Titan Spawn
+
+Wiccabel
+
+Accidental Breakage
+
+A Special Service
+
+Antlion
+
+A Tail of Hell Will Grow
+
+Bending The Rules
+
+Bonus Round
+
+Chapter 3: World of Screens
+
+Cuptain
+
+Green's Apron
+
+Important Clerk
+
+Jevil, Finally Free
+
+Jubilant Joyrider
+
+Lancer, Sweet Ride
+
+Nubert, Beloved
+
+Pain Of Spotlight
+
+Pippins
+
+Fear of Abandonment
+
+Rude Buster
+
+Rudinn
+
+Rudinn Ranger
+
+Shot In The Dark
+
+Stolen Strategy
+
+Susie's Idea
+
+Susie, Rough Student
+
+Warrior Of The Sauce
+
+Willful Peon
+
+X-Slash
+
+Block Tree
+
+Something Borrowed
+
+Car Guy
+
+Chapter 5: A Field of Pink and Gold
+
+Duck Side Ride
+
+Fear of Smothering
+
+Generous Patron
+
+Floradinn
+
+Gerson, Rough Teacher
+
+Green, Kind Chef
+
+Jockingston Grows The Beard
+
+Knock Their Hats Off
+
+Kooby
+
+Leafling
+
+Lost In The Field of Dreams
+
+Moss Muncher
+
+Ms. Boom
+
+Ribbick
+
+Shadow Of An Act Never Done
+
+Smitten Cactus
+
+Sports Kid
+
+The Crowd Goes Wild
+
+The Green Rivers Flow
+
+A Destined View
+
+Alvin, Kind Priest
+
+Aqua's Knife
+
+Aqua, Impish Sprout
+
+Asgore, Lost in Theory
+
+Blue, Sweet Truthsayer
+rules_text: Partner with Yellow, Self-Inflicted Justice [i](When this creature enters, target player may put Yellow into their hand from their library, then shuffle.)[/i]
+Whenever a creature would leave your battlefield for the first time each turn, return it to the battlefield tapped under your control. Then create a Puzzle token [i](it's an Artifact with “{T},{1}, Sacrifice this artifact: Choose one: -Gain 1 life -Scry 1 -Deal 1 damage to target opponent)[/i] [i](It's an artifact with “{T}, {1}, Sacrifice this token: Choose one: -Gain 1 life —Scry 1 -Deal 1 damage to target opponent.”)[/i] => Partner with Yellow, Self-Inflicted Justice [i](When this creature enters, target player may put Yellow into their hand from their library, then shuffle.)[/i]
+Whenever a creature would leave your battlefield for the first time each turn, return it to the battlefield tapped under your control. Then create a Puzzle token [i](It's an artifact with “{T}, {1}, Sacrifice this token: Choose one: -Gain 1 life —Scry 1 -Deal 1 damage to target opponent.”)[/i]
+pt:  => 3/4
+
+Fight for Fame
+
+Fight For Freedom
+
+Flowery's Scarf
+
+Icey Handoff
+
+K Round, Impenetrable
+
+King, Card Menace
+
+Kris and Ralsei, Prophecy Bound
+
+Lancer, Hench-Kid
+
+Malius, Smith Head
+
+Noelle, Used Up
+
+Orange's Glove
+
+Orange, Brave Mouse
+
+Queen, Cyber Overmistress
+
+Ramb, Too Much Knowledge
+
+Seam, Scavenger Of Battle
+
+Seth's Spectacles
+
+Seth, Bookworm
+
+Sound Of Justice, Facsimilie
+
+Spamton, Missed [[Shot]]
+
+Susie and Lancer, Bad Guys
+
+Susie and Ralsei, Castle Town Heroes
+
+Sweet Cap'n Cakes, Music Enthusiasts
+
+Tenna, CRT Let Loose
+
+The Delta Warriors
+
+Triple Trucies
+
+Undyne, Late Night Responder
+
+Yellow, Self-Inflicted Justice
+
+Axe Of Justice
+
+Black Shard
+
+Dealmaker
+
+Devilknife
+
+Fiendly Visage
+
+Jevilstail
+
+Petal Dance
+
+Puppet Scarf
+
+Shadow Mantle
+
+Terakota
+
+Bountiful Promenade
+
+Yellow's Hat
+
+Luxury Suite
+
+Morphic Pool
+
+Rejuvinating Springs
+
+Sea of Clouds
+
+Spectator Seating
+
+Spire Garden
+
+Training Center
+
+Vault of Champions
+
+Undergrowth Stadium
+
+Starwalker
+
+Battle for Card Castle
+
+Queen Battle
+
+Giga Queen Fight
+cost: {U}{R}{W} => {1}{U}{R}{W}
+rules_text: [i](All players may attack or defend a Boss Battle When its defeated, the player who removed the last defense counter from it puts it onto the battlefield transformed under their control.)[/i] => [i](All players may attack or defend a Boss Battle When its defeated, the player who removed the last defense counter from it puts it onto the battlefield transformed under their control.)[/i]
+When you cast this spell, for each opponent exile a card from each opponent's graveyard. For each nonland noncreature spell exiled this way create a treasure token.
+loyalty:  => 8
+
+Tenna Fight
+
+Fight With The Knight
+
+Gerson Fight
+
+Fight for Family
+
+Fight For Idol
+
+The Path Of Strength
+
+Gerson, Young Mentor
+
+Kris, Reluctant Host
+
+Ralsei, Definitely Normal
+
+Clover Fight
+
+Berdly, Light Nerd
+
+Noelle, Star Pupil
+
+Susie, Rebelious Nature
+
+Toriel, Schoolyard Mentor
+
+Fight with The Dark $!? Squad
+
+Your Dads My Best Friend
+
+Mutual Regrowth
+
+Shattering Reality
+rules_text: Roll a d6, exile that many cards from the top of your library, you can play them until the end of your next turn. 
+Madness {R} [i](If you discard this card, discard it into exile. When you do, cast it for its madness cost or put it into your graveyard.)[/i] => Roll a d6, exile that many cards from the top of your library, you can play them until the end of your next turn. 
+If you descended this turn add {R}{R}{R} to your mana pool. [i](You descended if a permanent card was put into your graveyard from anywhere this turn.)[/i]
+
+Leaving The Barrier
+
+Unveiled Power
+
+Fireshock
+
+What Remains in Shadow
+
+There you are!
+
+A Prince's Hope
+
+Snowgrave
+
+Lightners Live
+
+Selfish Wants
+
+Fight In The Dark
+
+Sans, New Guy
+
+Bloxer
+rules_text: Whenever another creature enters the battlefield under your control Choose one:
+-This creature gains Trample
+-This creature gains Menace
+-This creature gains First strike => Whenever another creature enters the battlefield under your control Choose one:
+-This creature gains Trample until end of turn.
+-This creature gains Menace until end of turn.
+-This creature gains First strike until end of turn.
+
+Castle Town
+
+Cyber City
+
+TV World
+
+Sanctuary
+
+The Garden
+
+Winglade
+
+Healsmith Apprentice
+
+Joyous Memory
+
+Monster Movie
+
+Rudy Holiday, Bed Bound
+
+Carol Holiday, Always Scowling
+
+The Holiday House
+
+The Mikes
+
+Goulden Sam
+
+Tasque Manager
+
+Ambyu-Lance
+
+Lanino, Weather Man
+
+Elnina, Weather Woman
+rules_text: Partner with Lanino, Weather Man [i](When this creature enters, target player may put Lanino into their hand from their library, then shuffle.)[/i]
+Whenever an opponent controls attacks your team, creatures your team controls gain Flying and First strike until end of turn, unless that player pays {2} => Partner with Lanino, Weather Man [i](When this creature enters, target player may put Lanino into their hand from their library, then shuffle.)[/i]
+Whenever an opponent controls attacks your team, creatures your team controls gain Flying and First strike until end of turn, unless that player pays {2}.
+
+Shuttah
+
+Zapper
+
+Trashy
+
+Guei
+
+Balthizard
+
+Miss Mizzle
+
+Sound Priests
+
+Netskie
+
+Hopschef
+
+The Feather
+
+Mantis Dancer
+
+Haunting The Narrative
+
+Maus
+
+Sleepover!!
+
+Road Rage
+
+Jarona!
+
+Inflict Gravity
+
+Alphys
+
+Inflict Bravery
+
+Inflict Guard
+type:  => Instant
+
+Inflict Gun
+
+'Sans
+flavor_text: [i]Will the egg do something? who knows.[/i] => [i]Clopen[/i]
+
+Soulless Hunch
+
+Pizzapants
+
+Random Encounter
+
+Split Up
+
+Ralsei's Idea
+
+Temmie
+rules_text: Whenever you face a dilemma Temmie gets a funds counter. [i](You face a dilemma as you choose one or more modes for a spell or ability.)[/i]
+Once temmie has 10 funds counters temmie gets +10/+10 and whenever you attack, draw two cards. => Whenever you face a dilemma Temmie gets a funds counter. [i](You face a dilemma as you choose one or more modes for a spell or ability.)[/i]
+Once Temmie has 10 funds counters Temmie gets +10/+10 and whenever you attack, draw two cards.
+
+Napstablook, Lonely Deputy
+
+Mystery Man
+
+Blazing Guest
+
+The Vessel
+
+Mouse with the really big hat.
+
+Froggit
+
+Rowdy Inmates
+
+Inflict Rails
+
+Retired Royal Guards
+
+Ice Wolf
+
+Pot Archer
+
+Onion San
+
+Nail Hand lady
+
+Clam dude
+
+Werewerewire
+cost: {U} => {1}{U}{U}
+
+Ralsei's Dummy
+
+Business Guy
+
+That Damn Dog
+
+Mercy Route
+
+Save State
+
+Roaring Knight
+
+True Smorgasborg
+
+Kris and Susie, Chaotic Duo
+
+Friend
+
+Puzzle
+
+Treasure
+
+Junk
+
+Food
+
+Human Copy
+
+Spirit
+
+Copy
+
+
+VERSION 1 CHANGELOG
 ====================
 
 First version published.

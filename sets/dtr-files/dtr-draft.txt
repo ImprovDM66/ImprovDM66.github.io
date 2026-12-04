@@ -519,7 +519,7 @@
 		},
 		{
 			"name": "ERAM, Mantle Holder",
-			"rarity": "common",
+			"rarity": "uncommon",
 			"mana_cost": "{3}{B}",
 			"type": "Legendary Creature — Shadow Darkner",
 			"collector_number": "94",
@@ -1093,7 +1093,7 @@
 		},
 		{
 			"name": "Green, Kind Chef",
-			"rarity": "common",
+			"rarity": "rare",
 			"mana_cost": "{3}{G}{G}",
 			"type": "Legendary Creature — Plant Cook",
 			"collector_number": "189",
@@ -1364,7 +1364,7 @@
 		},
 		{
 			"name": "King, Card Menace",
-			"rarity": "common",
+			"rarity": "uncommon",
 			"mana_cost": "{3}{U}{B}",
 			"type": "Legendary Creature — Card Darkner",
 			"collector_number": "232",
@@ -1444,7 +1444,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Island",
-			"collector_number": "282",
+			"collector_number": "283",
 			"image_uris": {
 				"en": "https://improvdm66.github.io/sets/dtr-files/img/146.png"
 			}
@@ -1541,7 +1541,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{3}{R/G}{R/W}",
 			"type": "Legendary Creature — Dinasour Goat Hero",
-			"collector_number": "255",
+			"collector_number": "256",
 			"image_uris": {
 				"en": "https://improvdm66.github.io/sets/dtr-files/img/156.png"
 			}
@@ -1601,7 +1601,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Forest",
-			"collector_number": "285",
+			"collector_number": "286",
 			"image_uris": {
 				"en": "https://improvdm66.github.io/sets/dtr-files/img/162.png"
 			}
@@ -1621,7 +1621,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{7}",
 			"type": "Artifact — Equipment",
-			"collector_number": "256",
+			"collector_number": "257",
 			"image_uris": {
 				"en": "https://improvdm66.github.io/sets/dtr-files/img/164.png"
 			}
@@ -1631,7 +1631,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{7}",
 			"type": "Artifact — Equipment",
-			"collector_number": "257",
+			"collector_number": "258",
 			"image_uris": {
 				"en": "https://improvdm66.github.io/sets/dtr-files/img/165.png"
 			}
@@ -1641,7 +1641,7 @@
 			"rarity": "rare",
 			"mana_cost": "{7}",
 			"type": "Artifact — Equipment",
-			"collector_number": "258",
+			"collector_number": "259",
 			"image_uris": {
 				"en": "https://improvdm66.github.io/sets/dtr-files/img/166.png"
 			}
@@ -1651,7 +1651,7 @@
 			"rarity": "common",
 			"mana_cost": "{7}",
 			"type": "Artifact — Equipment",
-			"collector_number": "259",
+			"collector_number": "260",
 			"image_uris": {
 				"en": "https://improvdm66.github.io/sets/dtr-files/img/167.png"
 			}
@@ -1661,7 +1661,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}",
 			"type": "Artifact",
-			"collector_number": "260",
+			"collector_number": "261",
 			"image_uris": {
 				"en": "https://improvdm66.github.io/sets/dtr-files/img/168.png"
 			}
@@ -1671,7 +1671,7 @@
 			"rarity": "common",
 			"mana_cost": "{5}",
 			"type": "Artifact — Equipment",
-			"collector_number": "261",
+			"collector_number": "262",
 			"image_uris": {
 				"en": "https://improvdm66.github.io/sets/dtr-files/img/169.png"
 			}
@@ -1691,7 +1691,7 @@
 			"rarity": "rare",
 			"mana_cost": "{4}",
 			"type": "Artifact — Equipment",
-			"collector_number": "262",
+			"collector_number": "263",
 			"image_uris": {
 				"en": "https://improvdm66.github.io/sets/dtr-files/img/171.png"
 			}
@@ -1701,7 +1701,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{5}",
 			"type": "Artifact — Equipment",
-			"collector_number": "263",
+			"collector_number": "264",
 			"image_uris": {
 				"en": "https://improvdm66.github.io/sets/dtr-files/img/172.png"
 			}
@@ -1711,7 +1711,7 @@
 			"rarity": "common",
 			"mana_cost": "{4}",
 			"type": "Artifact Creature — Darkner Contruct",
-			"collector_number": "264",
+			"collector_number": "265",
 			"image_uris": {
 				"en": "https://improvdm66.github.io/sets/dtr-files/img/173.png"
 			}
@@ -1721,7 +1721,7 @@
 			"rarity": "rare",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "265",
+			"collector_number": "266",
 			"image_uris": {
 				"en": "https://improvdm66.github.io/sets/dtr-files/img/174.png"
 			}
@@ -1741,7 +1741,7 @@
 			"rarity": "rare",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "269",
+			"collector_number": "270",
 			"image_uris": {
 				"en": "https://improvdm66.github.io/sets/dtr-files/img/176.png"
 			}
@@ -1751,7 +1751,7 @@
 			"rarity": "rare",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "270",
+			"collector_number": "271",
 			"image_uris": {
 				"en": "https://improvdm66.github.io/sets/dtr-files/img/177.png"
 			}
@@ -1761,7 +1761,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Mountain",
-			"collector_number": "284",
+			"collector_number": "285",
 			"image_uris": {
 				"en": "https://improvdm66.github.io/sets/dtr-files/img/178.png"
 			}
@@ -1771,7 +1771,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Plains",
-			"collector_number": "281",
+			"collector_number": "282",
 			"image_uris": {
 				"en": "https://improvdm66.github.io/sets/dtr-files/img/179.png"
 			}
@@ -1781,7 +1781,7 @@
 			"rarity": "rare",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "271",
+			"collector_number": "272",
 			"image_uris": {
 				"en": "https://improvdm66.github.io/sets/dtr-files/img/180.png"
 			}
@@ -1791,7 +1791,7 @@
 			"rarity": "rare",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "274",
+			"collector_number": "275",
 			"image_uris": {
 				"en": "https://improvdm66.github.io/sets/dtr-files/img/181.png"
 			}
@@ -1801,7 +1801,7 @@
 			"rarity": "rare",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "275",
+			"collector_number": "276",
 			"image_uris": {
 				"en": "https://improvdm66.github.io/sets/dtr-files/img/182.png"
 			}
@@ -1811,7 +1811,7 @@
 			"rarity": "rare",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "276",
+			"collector_number": "277",
 			"image_uris": {
 				"en": "https://improvdm66.github.io/sets/dtr-files/img/183.png"
 			}
@@ -1821,7 +1821,7 @@
 			"rarity": "rare",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "277",
+			"collector_number": "278",
 			"image_uris": {
 				"en": "https://improvdm66.github.io/sets/dtr-files/img/184.png"
 			}
@@ -1831,7 +1831,7 @@
 			"rarity": "rare",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "280",
+			"collector_number": "281",
 			"image_uris": {
 				"en": "https://improvdm66.github.io/sets/dtr-files/img/185.png"
 			}
@@ -1841,7 +1841,7 @@
 			"rarity": "rare",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "279",
+			"collector_number": "280",
 			"image_uris": {
 				"en": "https://improvdm66.github.io/sets/dtr-files/img/186.png"
 			}
@@ -1851,7 +1851,7 @@
 			"rarity": "common",
 			"mana_cost": "",
 			"type": "Basic Land — Swamp",
-			"collector_number": "283",
+			"collector_number": "284",
 			"image_uris": {
 				"en": "https://improvdm66.github.io/sets/dtr-files/img/187.png"
 			}
@@ -1903,7 +1903,7 @@
 		{
 			"name": "Giga Queen Fight",
 			"rarity": "uncommon",
-			"mana_cost": "{U}{R}{W}",
+			"mana_cost": "{1}{U}{R}{W}",
 			"type": "Battle — Boss",
 			"collector_number": "229",
 			"back": {
@@ -2285,7 +2285,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "266",
+			"collector_number": "267",
 			"image_uris": {
 				"en": "https://improvdm66.github.io/sets/dtr-files/img/234.png"
 			}
@@ -2295,7 +2295,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "267",
+			"collector_number": "268",
 			"image_uris": {
 				"en": "https://improvdm66.github.io/sets/dtr-files/img/235.png"
 			}
@@ -2305,7 +2305,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "278",
+			"collector_number": "279",
 			"image_uris": {
 				"en": "https://improvdm66.github.io/sets/dtr-files/img/236.png"
 			}
@@ -2315,7 +2315,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "272",
+			"collector_number": "273",
 			"image_uris": {
 				"en": "https://improvdm66.github.io/sets/dtr-files/img/237.png"
 			}
@@ -2325,7 +2325,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "268",
+			"collector_number": "269",
 			"image_uris": {
 				"en": "https://improvdm66.github.io/sets/dtr-files/img/238.png"
 			}
@@ -2661,7 +2661,7 @@
 			"name": "Inflict Guard",
 			"rarity": "uncommon",
 			"mana_cost": "{2}{G}",
-			"type": "",
+			"type": "Instant",
 			"collector_number": "194",
 			"image_uris": {
 				"en": "https://improvdm66.github.io/sets/dtr-files/img/272.png"
@@ -2682,7 +2682,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "",
 			"type": "Land",
-			"collector_number": "273",
+			"collector_number": "274",
 			"image_uris": {
 				"en": "https://improvdm66.github.io/sets/dtr-files/img/274.png"
 			}
@@ -2890,7 +2890,7 @@
 		{
 			"name": "Werewerewire",
 			"rarity": "rare",
-			"mana_cost": "{U}",
+			"mana_cost": "{1}{U}{U}",
 			"type": "Creature — Darkner Citizen",
 			"collector_number": "86",
 			"image_uris": {
@@ -2928,7 +2928,7 @@
 			}
 		},
 		{
-			"name": "Top chef",
+			"name": "Top Chef",
 			"rarity": "rare",
 			"mana_cost": "{3}{R}{R}",
 			"type": "Creature — Darkner Chef",
@@ -2958,7 +2958,7 @@
 			}
 		},
 		{
-			"name": "Festival Day preperation",
+			"name": "Festival Day Preperation",
 			"rarity": "mythic",
 			"mana_cost": "{4}{G}{G}",
 			"type": "Enchantment — Saga",
@@ -3076,6 +3076,16 @@
 			"image_uris": {
 				"en": "https://improvdm66.github.io/sets/dtr-files/img/313.png"
 			}
+		},
+		{
+			"name": "Susie and Noelle, Hometown Royalty",
+			"rarity": "mythic",
+			"mana_cost": "{3}{R/W}{W/U}",
+			"type": "Legendary Creature — Dinasour Elk Monster",
+			"collector_number": "255",
+			"image_uris": {
+				"en": "https://improvdm66.github.io/sets/dtr-files/img/314.png"
+			}
 		}
 	]
 
@@ -3099,6 +3109,7 @@
 	2 Stolen Strategy
 	2 Warrior Of The Sauce
 	2 Chapter 5: A Field of Pink and Gold
+	2 Green, Kind Chef
 	2 A Destined View
 	2 Blue, Sweet Truthsayer
 	2 Fight for Fame
@@ -3161,13 +3172,14 @@
 	2 Werewerewire
 	2 Ralsei's Dummy
 	1 That Damn Dog
-	2 Top chef
+	2 Top Chef
 	1 Mercy Route
 	1 Save State
-	1 Festival Day preperation
+	1 Festival Day Preperation
 	1 Roaring Knight
 	1 True Smorgasborg
 	1 Kris and Susie, Chaotic Duo
+	1 Susie and Noelle, Hometown Royalty
 [uncommon(3)]
 	4 Ralsei, Speed Bump
 	4 Watchful Kid
@@ -3179,6 +3191,7 @@
 	4 Thrash Yourself
 	4 Battle For Identity
 	4 Dark Deal
+	4 ERAM, Mantle Holder
 	4 Inner Demon
 	4 Quiet Kid
 	4 Bending The Rules
@@ -3200,6 +3213,7 @@
 	4 Asgore, Lost in Theory
 	4 Icey Handoff
 	4 K Round, Impenetrable
+	4 King, Card Menace
 	4 Lancer, Hench-Kid
 	4 Malius, Smith Head
 	4 Orange's Glove
@@ -3311,7 +3325,6 @@
 	8 Coaxed Truth
 	8 Dread Call
 	8 Dreams of a Better World
-	8 ERAM, Mantle Holder
 	8 Fan Favorite
 	8 Fear of Fatherly Hate
 	8 Feed The Swarm
@@ -3342,7 +3355,6 @@
 	8 Car Guy
 	8 Fear of Smothering
 	8 Floradinn
-	8 Green, Kind Chef
 	8 Jockingston Grows The Beard
 	8 Knock Their Hats Off
 	8 Kooby
@@ -3355,7 +3367,6 @@
 	8 Smitten Cactus
 	8 The Green Rivers Flow
 	8 Fight For Freedom
-	8 King, Card Menace
 	8 Devilknife
 	8 Fiendly Visage
 	8 Jevilstail
@@ -3397,7 +3408,6 @@
 	8 Coaxed Truth
 	8 Dread Call
 	8 Dreams of a Better World
-	8 ERAM, Mantle Holder
 	8 Fan Favorite
 	8 Fear of Fatherly Hate
 	8 Feed The Swarm
@@ -3428,7 +3438,6 @@
 	8 Car Guy
 	8 Fear of Smothering
 	8 Floradinn
-	8 Green, Kind Chef
 	8 Jockingston Grows The Beard
 	8 Knock Their Hats Off
 	8 Kooby
@@ -3441,7 +3450,6 @@
 	8 Smitten Cactus
 	8 The Green Rivers Flow
 	8 Fight For Freedom
-	8 King, Card Menace
 	8 Devilknife
 	8 Fiendly Visage
 	8 Jevilstail
@@ -3500,7 +3508,7 @@
 	6 Dark Deal
 	12 Dread Call
 	12 Dreams of a Better World
-	12 ERAM, Mantle Holder
+	6 ERAM, Mantle Holder
 	12 Fan Favorite
 	12 Fear of Fatherly Hate
 	12 Feed The Swarm
@@ -3556,7 +3564,7 @@
 	6 Generous Patron
 	12 Floradinn
 	6 Gerson, Rough Teacher
-	12 Green, Kind Chef
+	2 Green, Kind Chef
 	12 Jockingston Grows The Beard
 	12 Knock Their Hats Off
 	12 Kooby
@@ -3581,7 +3589,7 @@
 	1 Flowery's Scarf
 	6 Icey Handoff
 	6 K Round, Impenetrable
-	12 King, Card Menace
+	6 King, Card Menace
 	1 Kris and Ralsei, Prophecy Bound
 	6 Lancer, Hench-Kid
 	6 Malius, Smith Head
@@ -3722,13 +3730,14 @@
 	2 Ralsei's Dummy
 	6 Business Guy
 	1 That Damn Dog
-	2 Top chef
+	2 Top Chef
 	1 Mercy Route
 	1 Save State
-	1 Festival Day preperation
+	1 Festival Day Preperation
 	1 Roaring Knight
 	1 True Smorgasborg
 	1 Kris and Susie, Chaotic Duo
+	1 Susie and Noelle, Hometown Royalty
 [wildcard(1)]
 	6 Ponman
 	6 Stuck In The Bunker
@@ -3781,7 +3790,7 @@
 	15 Dark Deal
 	6 Dread Call
 	6 Dreams of a Better World
-	6 ERAM, Mantle Holder
+	15 ERAM, Mantle Holder
 	6 Fan Favorite
 	6 Fear of Fatherly Hate
 	6 Feed The Swarm
@@ -3837,7 +3846,7 @@
 	15 Generous Patron
 	6 Floradinn
 	15 Gerson, Rough Teacher
-	6 Green, Kind Chef
+	7 Green, Kind Chef
 	6 Jockingston Grows The Beard
 	6 Knock Their Hats Off
 	6 Kooby
@@ -3862,7 +3871,7 @@
 	4 Flowery's Scarf
 	15 Icey Handoff
 	15 K Round, Impenetrable
-	6 King, Card Menace
+	15 King, Card Menace
 	4 Kris and Ralsei, Prophecy Bound
 	15 Lancer, Hench-Kid
 	15 Malius, Smith Head
@@ -4003,10 +4012,11 @@
 	7 Ralsei's Dummy
 	15 Business Guy
 	4 That Damn Dog
-	7 Top chef
+	7 Top Chef
 	4 Mercy Route
 	4 Save State
-	4 Festival Day preperation
+	4 Festival Day Preperation
 	4 Roaring Knight
 	4 True Smorgasborg
 	4 Kris and Susie, Chaotic Duo
+	4 Susie and Noelle, Hometown Royalty
