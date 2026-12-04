@@ -3089,7 +3089,7 @@
 		}
 	]
 
-[rare(1)]
+[rare(2)]
 	2 Chapter 4: Sanctuary
 	2 The Calm Field
 	2 A Gift From the Veil
@@ -3373,7 +3373,7 @@
 	8 Terakota
 	8 Maus
 	8 Blazing Guest
-[common | masterpiece(1)]
+[common | masterpiece(0)]
 	8 Ponman
 	8 Stuck In The Bunker
 	8 A World Apart
