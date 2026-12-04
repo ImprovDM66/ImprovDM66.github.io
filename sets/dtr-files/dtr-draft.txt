@@ -3456,7 +3456,7 @@
 	8 Terakota
 	8 Maus
 	8 Blazing Guest
-[foil(1)]
+[foil(0)]
 	12 Ponman
 	12 Stuck In The Bunker
 	12 A World Apart
@@ -3738,7 +3738,7 @@
 	1 True Smorgasborg
 	1 Kris and Susie, Chaotic Duo
 	1 Susie and Noelle, Hometown Royalty
-[wildcard(1)]
+[wildcard(2)]
 	6 Ponman
 	6 Stuck In The Bunker
 	6 A World Apart
