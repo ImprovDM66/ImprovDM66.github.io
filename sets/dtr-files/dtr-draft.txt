@@ -3290,7 +3290,7 @@
 	4 Nail Hand lady
 	4 Clam dude
 	4 Business Guy
-[common(6)]
+[common(5)]
 	8 Ponman
 	8 Stuck In The Bunker
 	8 A World Apart
@@ -3373,7 +3373,7 @@
 	8 Terakota
 	8 Maus
 	8 Blazing Guest
-[common | masterpiece(0)]
+[common | masterpiece(1)]
 	8 Ponman
 	8 Stuck In The Bunker
 	8 A World Apart
@@ -3456,7 +3456,7 @@
 	8 Terakota
 	8 Maus
 	8 Blazing Guest
-[foil(0)]
+[foil(1)]
 	12 Ponman
 	12 Stuck In The Bunker
 	12 A World Apart
